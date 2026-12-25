@@ -18,10 +18,11 @@ The code follows the Methods section of the paper, and the files in `results/` c
 | 9, datasets' own missingness (Brier points) | 72 | 0.1 | 0.9 |
 | 10, held-out ICU units (Brier points) | 32 | 0.2 | 0.8 |
 
-Two results sit close to a threshold and move in the re-run:
+Three results sit close to a threshold and move in the re-run:
 
 - By the paper's decision rule, 18 of the 24 outcome-linked configurations break here and 20 in the paper. The breaking point comes one ratio later on NHANES I (0.8) and on the ICU dataset (0.7).
 - The missingness dividend and pattern informativeness rank the breaking configurations equally well here (area under the curve 0.83 for both, against 0.90 and 0.81 in the paper).
+- With XGBoost and scikit-learn the distilled model stays within 3.5 Brier points of iterative imputation under full observation here (NHANES I, ratio 0.3), and within 3 in the paper.
 
 Serving times (Table 11) depend on the machine. Read them as ratios between methods.
 
