@@ -1,0 +1,5 @@
+Held-out unit,Stays,Deaths,"Native, source units","Native, held-out unit",Median,Median low,Median high,Iterative,Iterative low,Iterative high,Native + masking,Native + masking low,Native + masking high,Distilled native,Distilled native low,Distilled native high
+Coronary care,1769,12.7,92.5,86.5,-0.1,-0.6,0.4,0.7,0.0,1.4,-0.3,-0.8,0.3,-2.4,-2.9,-1.9
+Cardiac surgery recovery,2530,4.9,106.0,41.2,1.5,0.9,2.1,1.6,0.9,2.3,1.9,0.8,3.1,1.1,0.4,1.7
+Medical,4293,19.8,75.2,136.9,-0.7,-1.4,0.0,0.9,0.5,1.2,-0.6,-1.6,0.4,-0.3,-1.1,0.4
+Surgical,3408,14.9,92.3,103.5,0.8,0.4,1.2,2.1,1.0,3.2,0.3,-0.8,1.4,2.2,1.4,3.1

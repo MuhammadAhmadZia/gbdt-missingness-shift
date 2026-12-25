@@ -1,0 +1,38 @@
+{
+ "title": "Code and Results for \"Robustness of Native Missing-Value Handling in Boosted Trees under Missingness Shift\"",
+ "upload_type": "software",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Zia, Muhammad Ahmad",
+   "affiliation": "Department of Computer Science & IT, The University of Lahore, Lahore, Pakistan",
+   "orcid": "0000-0002-3208-6246"
+  },
+  {
+   "name": "Ikram, Atif",
+   "affiliation": "Department of Computer Science & IT, The University of Lahore, Lahore, Pakistan",
+   "orcid": "0000-0003-0784-0558"
+  },
+  {
+   "name": "Abu-Zanona, Marwan",
+   "affiliation": "Department of Management Information Systems, College of Business Administration, King Faisal University, Al-Ahsa, Saudi Arabia",
+   "orcid": "0009-0004-9969-5048"
+  },
+  {
+   "name": "Bin Sama, Ali Salem",
+   "affiliation": "Department of Management Information Systems, College of Business Administration, King Faisal University, Al-Ahsa, Saudi Arabia"
+  },
+  {
+   "name": "Abual-Rub, Mohammed",
+   "affiliation": "Department of Management Information Systems, College of Business Administration, King Faisal University, Al-Ahsa, Saudi Arabia"
+  },
+  {
+   "name": "AlJabr, Abdulmalik",
+   "affiliation": "Applied College, King Faisal University, Al-Ahsa, Saudi Arabia"
+  },
+  {
+   "name": "Almousa, Najla Abdulaziz",
+   "affiliation": "Department of Management Information Systems, College of Business Administration, King Faisal University, Al-Ahsa, Saudi Arabia"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+Alarm,"Spearman with debt, link removed","Spearman with debt, fully observed",AUROC for a breaking configuration
+Pattern informativeness,0.73,0.59,0.83
+Missingness dividend,0.73,0.64,0.83
+Audit gap,0.31,0.04,0.64
+Audit excess,0.68,0.47,0.8
+Audit drop,0.73,0.52,0.84

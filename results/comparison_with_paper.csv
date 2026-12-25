@@ -1,0 +1,707 @@
+table,row,column,paper,this_repository,difference
+5,"NHANES I, 1.0","Native, matched",126.0,125.9,-0.1
+5,"NHANES I, 1.0","Native, link removed",126.0,125.9,-0.1
+5,"NHANES I, 1.0","Native, fully observed",125.7,125.6,-0.1
+5,"NHANES I, 1.0","Iterative − native, fully observed",-0.3,0.9,1.2
+5,"NHANES I, 1.0","Iterative − native, fully observed low",-1.3,0.4,1.7
+5,"NHANES I, 1.0","Iterative − native, fully observed high",0.7,1.3,0.6
+5,"NHANES I, 1.0","Distilled − native, matched",-1.9,-1.4,0.5
+5,"NHANES I, 1.0","Distilled − native, matched low",-2.6,-2.0,0.6
+5,"NHANES I, 1.0","Distilled − native, matched high",-1.2,-0.8,0.4
+5,"NHANES I, 1.0","Distilled − native, fully observed",-1.8,-1.3,0.5
+5,"NHANES I, 1.0","Distilled − native, fully observed low",-2.6,-1.9,0.7
+5,"NHANES I, 1.0","Distilled − native, fully observed high",-1.1,-0.7,0.4
+5,"NHANES I, 0.9","Native, matched",125.2,125.4,0.2
+5,"NHANES I, 0.9","Native, link removed",126.3,126.5,0.2
+5,"NHANES I, 0.9","Native, fully observed",126.6,126.9,0.3
+5,"NHANES I, 0.9","Iterative − native, fully observed",-1.0,-0.8,0.2
+5,"NHANES I, 0.9","Iterative − native, fully observed low",-2.0,-1.5,0.5
+5,"NHANES I, 0.9","Iterative − native, fully observed high",-0.0,-0.2,-0.2
+5,"NHANES I, 0.9","Distilled − native, matched",-1.4,-1.5,-0.1
+5,"NHANES I, 0.9","Distilled − native, matched low",-2.2,-2.4,-0.2
+5,"NHANES I, 0.9","Distilled − native, matched high",-0.7,-0.6,0.1
+5,"NHANES I, 0.9","Distilled − native, fully observed",-2.4,-2.5,-0.1
+5,"NHANES I, 0.9","Distilled − native, fully observed low",-3.0,-3.1,-0.1
+5,"NHANES I, 0.9","Distilled − native, fully observed high",-1.7,-1.8,-0.1
+5,"NHANES I, 0.8","Native, matched",123.5,123.2,-0.3
+5,"NHANES I, 0.8","Native, link removed",128.1,128.0,-0.1
+5,"NHANES I, 0.8","Native, fully observed",131.1,131.0,-0.1
+5,"NHANES I, 0.8","Iterative − native, fully observed",-4.9,-4.3,0.6
+5,"NHANES I, 0.8","Iterative − native, fully observed low",-6.3,-5.2,1.1
+5,"NHANES I, 0.8","Iterative − native, fully observed high",-3.5,-3.5,0.0
+5,"NHANES I, 0.8","Distilled − native, matched",-0.9,-0.2,0.7
+5,"NHANES I, 0.8","Distilled − native, matched low",-1.8,-0.6,1.2
+5,"NHANES I, 0.8","Distilled − native, matched high",-0.0,0.3,0.3
+5,"NHANES I, 0.8","Distilled − native, fully observed",-6.2,-6.1,0.1
+5,"NHANES I, 0.8","Distilled − native, fully observed low",-7.4,-6.8,0.6
+5,"NHANES I, 0.8","Distilled − native, fully observed high",-5.0,-5.4,-0.4
+5,"NHANES I, 0.7","Native, matched",119.9,119.8,-0.1
+5,"NHANES I, 0.7","Native, link removed",131.7,131.6,-0.1
+5,"NHANES I, 0.7","Native, fully observed",139.9,140.4,0.5
+5,"NHANES I, 0.7","Iterative − native, fully observed",-12.0,-12.7,-0.7
+5,"NHANES I, 0.7","Iterative − native, fully observed low",-14.6,-14.5,0.1
+5,"NHANES I, 0.7","Iterative − native, fully observed high",-9.3,-10.9,-1.6
+5,"NHANES I, 0.7","Distilled − native, matched",0.7,1.2,0.5
+5,"NHANES I, 0.7","Distilled − native, matched low",-0.2,0.3,0.5
+5,"NHANES I, 0.7","Distilled − native, matched high",1.5,2.1,0.6
+5,"NHANES I, 0.7","Distilled − native, fully observed",-13.4,-14.5,-1.1
+5,"NHANES I, 0.7","Distilled − native, fully observed low",-15.9,-16.2,-0.3
+5,"NHANES I, 0.7","Distilled − native, fully observed high",-10.9,-12.8,-1.9
+5,"NHANES I, 0.5","Native, matched",107.3,106.6,-0.7
+5,"NHANES I, 0.5","Native, link removed",147.7,146.6,-1.1
+5,"NHANES I, 0.5","Native, fully observed",180.3,179.4,-0.9
+5,"NHANES I, 0.5","Iterative − native, fully observed",-46.3,-47.6,-1.3
+5,"NHANES I, 0.5","Iterative − native, fully observed low",-49.6,-52.0,-2.4
+5,"NHANES I, 0.5","Iterative − native, fully observed high",-42.9,-43.2,-0.3
+5,"NHANES I, 0.5","Distilled − native, matched",4.4,6.4,2.0
+5,"NHANES I, 0.5","Distilled − native, matched low",3.3,4.8,1.5
+5,"NHANES I, 0.5","Distilled − native, matched high",5.6,8.1,2.5
+5,"NHANES I, 0.5","Distilled − native, fully observed",-46.0,-47.7,-1.7
+5,"NHANES I, 0.5","Distilled − native, fully observed low",-49.6,-51.8,-2.2
+5,"NHANES I, 0.5","Distilled − native, fully observed high",-42.4,-43.6,-1.2
+5,"NHANES I, 0.3","Native, matched",84.7,83.8,-0.9
+5,"NHANES I, 0.3","Native, link removed",179.9,178.5,-1.4
+5,"NHANES I, 0.3","Native, fully observed",254.9,255.3,0.4
+5,"NHANES I, 0.3","Iterative − native, fully observed",-106.3,-113.5,-7.2
+5,"NHANES I, 0.3","Iterative − native, fully observed low",-112.3,-118.4,-6.1
+5,"NHANES I, 0.3","Iterative − native, fully observed high",-100.4,-108.6,-8.2
+5,"NHANES I, 0.3","Distilled − native, matched",9.5,13.0,3.5
+5,"NHANES I, 0.3","Distilled − native, matched low",8.0,11.1,3.1
+5,"NHANES I, 0.3","Distilled − native, matched high",11.0,14.8,3.8
+5,"NHANES I, 0.3","Distilled − native, fully observed",-101.7,-108.9,-7.2
+5,"NHANES I, 0.3","Distilled − native, fully observed low",-107.1,-113.7,-6.6
+5,"NHANES I, 0.3","Distilled − native, fully observed high",-96.3,-104.1,-7.8
+5,"ICU, 1.0","Native, matched",95.4,94.9,-0.5
+5,"ICU, 1.0","Native, link removed",95.4,94.9,-0.5
+5,"ICU, 1.0","Native, fully observed",92.4,91.7,-0.7
+5,"ICU, 1.0","Iterative − native, fully observed",1.0,1.7,0.7
+5,"ICU, 1.0","Iterative − native, fully observed low",-0.1,0.8,0.9
+5,"ICU, 1.0","Iterative − native, fully observed high",2.0,2.6,0.6
+5,"ICU, 1.0","Distilled − native, matched",0.3,0.6,0.3
+5,"ICU, 1.0","Distilled − native, matched low",-0.2,-0.1,0.1
+5,"ICU, 1.0","Distilled − native, matched high",0.8,1.3,0.5
+5,"ICU, 1.0","Distilled − native, fully observed",-0.4,0.1,0.5
+5,"ICU, 1.0","Distilled − native, fully observed low",-0.9,-0.5,0.4
+5,"ICU, 1.0","Distilled − native, fully observed high",0.2,0.6,0.4
+5,"ICU, 0.9","Native, matched",94.2,94.6,0.4
+5,"ICU, 0.9","Native, link removed",95.3,95.5,0.2
+5,"ICU, 0.9","Native, fully observed",92.2,92.1,-0.1
+5,"ICU, 0.9","Iterative − native, fully observed",1.4,0.9,-0.5
+5,"ICU, 0.9","Iterative − native, fully observed low",0.3,0.1,-0.2
+5,"ICU, 0.9","Iterative − native, fully observed high",2.4,1.7,-0.7
+5,"ICU, 0.9","Distilled − native, matched",0.7,0.2,-0.5
+5,"ICU, 0.9","Distilled − native, matched low",0.3,-0.5,-0.8
+5,"ICU, 0.9","Distilled − native, matched high",1.1,0.9,-0.2
+5,"ICU, 0.9","Distilled − native, fully observed",-0.4,-0.5,-0.1
+5,"ICU, 0.9","Distilled − native, fully observed low",-0.9,-1.0,-0.1
+5,"ICU, 0.9","Distilled − native, fully observed high",0.2,0.0,-0.2
+5,"ICU, 0.8","Native, matched",93.2,93.0,-0.2
+5,"ICU, 0.8","Native, link removed",96.8,96.4,-0.4
+5,"ICU, 0.8","Native, fully observed",94.5,93.7,-0.8
+5,"ICU, 0.8","Iterative − native, fully observed",-1.5,-1.0,0.5
+5,"ICU, 0.8","Iterative − native, fully observed low",-2.5,-2.2,0.3
+5,"ICU, 0.8","Iterative − native, fully observed high",-0.4,0.3,0.7
+5,"ICU, 0.8","Distilled − native, matched",0.6,0.8,0.2
+5,"ICU, 0.8","Distilled − native, matched low",-0.1,0.3,0.4
+5,"ICU, 0.8","Distilled − native, matched high",1.3,1.4,0.1
+5,"ICU, 0.8","Distilled − native, fully observed",-2.8,-2.4,0.4
+5,"ICU, 0.8","Distilled − native, fully observed low",-3.6,-3.6,0.0
+5,"ICU, 0.8","Distilled − native, fully observed high",-2.1,-1.1,1.0
+5,"ICU, 0.7","Native, matched",90.9,90.9,0.0
+5,"ICU, 0.7","Native, link removed",98.8,98.7,-0.1
+5,"ICU, 0.7","Native, fully observed",98.6,97.8,-0.8
+5,"ICU, 0.7","Iterative − native, fully observed",-5.6,-4.8,0.8
+5,"ICU, 0.7","Iterative − native, fully observed low",-6.8,-6.1,0.7
+5,"ICU, 0.7","Iterative − native, fully observed high",-4.4,-3.5,0.9
+5,"ICU, 0.7","Distilled − native, matched",1.2,1.6,0.4
+5,"ICU, 0.7","Distilled − native, matched low",0.4,1.1,0.7
+5,"ICU, 0.7","Distilled − native, matched high",2.0,2.1,0.1
+5,"ICU, 0.7","Distilled − native, fully observed",-7.0,-6.2,0.8
+5,"ICU, 0.7","Distilled − native, fully observed low",-8.1,-7.6,0.5
+5,"ICU, 0.7","Distilled − native, fully observed high",-5.9,-4.8,1.1
+5,"ICU, 0.5","Native, matched",83.7,83.6,-0.1
+5,"ICU, 0.5","Native, link removed",105.6,105.5,-0.1
+5,"ICU, 0.5","Native, fully observed",116.1,115.8,-0.3
+5,"ICU, 0.5","Iterative − native, fully observed",-22.5,-22.4,0.1
+5,"ICU, 0.5","Iterative − native, fully observed low",-24.8,-24.7,0.1
+5,"ICU, 0.5","Iterative − native, fully observed high",-20.2,-20.0,0.2
+5,"ICU, 0.5","Distilled − native, matched",4.7,5.1,0.4
+5,"ICU, 0.5","Distilled − native, matched low",3.7,4.2,0.5
+5,"ICU, 0.5","Distilled − native, matched high",5.7,6.0,0.3
+5,"ICU, 0.5","Distilled − native, fully observed",-23.3,-23.2,0.1
+5,"ICU, 0.5","Distilled − native, fully observed low",-25.5,-25.8,-0.3
+5,"ICU, 0.5","Distilled − native, fully observed high",-21.1,-20.7,0.4
+5,"ICU, 0.3","Native, matched",71.2,69.8,-1.4
+5,"ICU, 0.3","Native, link removed",116.7,116.1,-0.6
+5,"ICU, 0.3","Native, fully observed",150.7,148.9,-1.8
+5,"ICU, 0.3","Iterative − native, fully observed",-56.2,-54.8,1.4
+5,"ICU, 0.3","Iterative − native, fully observed low",-59.5,-59.4,0.1
+5,"ICU, 0.3","Iterative − native, fully observed high",-52.8,-50.2,2.6
+5,"ICU, 0.3","Distilled − native, matched",10.5,12.4,1.9
+5,"ICU, 0.3","Distilled − native, matched low",9.4,11.0,1.6
+5,"ICU, 0.3","Distilled − native, matched high",11.6,13.9,2.3
+5,"ICU, 0.3","Distilled − native, fully observed",-56.4,-54.4,2.0
+5,"ICU, 0.3","Distilled − native, fully observed low",-59.7,-59.0,0.7
+5,"ICU, 0.3","Distilled − native, fully observed high",-53.1,-49.7,3.4
+5,"Diabetes, 1.0","Native, matched",82.4,82.5,0.1
+5,"Diabetes, 1.0","Native, link removed",82.4,82.5,0.1
+5,"Diabetes, 1.0","Native, fully observed",82.6,82.7,0.1
+5,"Diabetes, 1.0","Iterative − native, fully observed",-0.5,-0.2,0.3
+5,"Diabetes, 1.0","Iterative − native, fully observed low",-1.0,-0.6,0.4
+5,"Diabetes, 1.0","Iterative − native, fully observed high",-0.1,0.2,0.3
+5,"Diabetes, 1.0","Distilled − native, matched",-1.2,-1.3,-0.1
+5,"Diabetes, 1.0","Distilled − native, matched low",-1.5,-1.5,0.0
+5,"Diabetes, 1.0","Distilled − native, matched high",-1.0,-1.0,0.0
+5,"Diabetes, 1.0","Distilled − native, fully observed",-1.6,-1.6,0.0
+5,"Diabetes, 1.0","Distilled − native, fully observed low",-2.0,-1.9,0.1
+5,"Diabetes, 1.0","Distilled − native, fully observed high",-1.3,-1.2,0.1
+5,"Diabetes, 0.9","Native, matched",82.3,82.5,0.2
+5,"Diabetes, 0.9","Native, link removed",82.7,82.9,0.2
+5,"Diabetes, 0.9","Native, fully observed",84.0,84.1,0.1
+5,"Diabetes, 0.9","Iterative − native, fully observed",-1.2,-1.2,0.0
+5,"Diabetes, 0.9","Iterative − native, fully observed low",-1.8,-1.9,-0.1
+5,"Diabetes, 0.9","Iterative − native, fully observed high",-0.5,-0.6,-0.1
+5,"Diabetes, 0.9","Distilled − native, matched",-1.2,-1.4,-0.2
+5,"Diabetes, 0.9","Distilled − native, matched low",-1.5,-1.5,0.0
+5,"Diabetes, 0.9","Distilled − native, matched high",-1.0,-1.2,-0.2
+5,"Diabetes, 0.9","Distilled − native, fully observed",-3.0,-2.9,0.1
+5,"Diabetes, 0.9","Distilled − native, fully observed low",-3.6,-3.5,0.1
+5,"Diabetes, 0.9","Distilled − native, fully observed high",-2.4,-2.4,0.0
+5,"Diabetes, 0.8","Native, matched",81.7,82.1,0.4
+5,"Diabetes, 0.8","Native, link removed",83.3,83.6,0.3
+5,"Diabetes, 0.8","Native, fully observed",87.3,87.1,-0.2
+5,"Diabetes, 0.8","Iterative − native, fully observed",-3.5,-3.4,0.1
+5,"Diabetes, 0.8","Iterative − native, fully observed low",-4.6,-4.6,0.0
+5,"Diabetes, 0.8","Iterative − native, fully observed high",-2.4,-2.3,0.1
+5,"Diabetes, 0.8","Distilled − native, matched",-1.0,-1.2,-0.2
+5,"Diabetes, 0.8","Distilled − native, matched low",-1.3,-1.6,-0.3
+5,"Diabetes, 0.8","Distilled − native, matched high",-0.7,-0.9,-0.2
+5,"Diabetes, 0.8","Distilled − native, fully observed",-5.9,-5.6,0.3
+5,"Diabetes, 0.8","Distilled − native, fully observed low",-7.0,-6.8,0.2
+5,"Diabetes, 0.8","Distilled − native, fully observed high",-4.9,-4.5,0.4
+5,"Diabetes, 0.7","Native, matched",80.7,81.3,0.6
+5,"Diabetes, 0.7","Native, link removed",84.4,84.9,0.5
+5,"Diabetes, 0.7","Native, fully observed",92.5,93.0,0.5
+5,"Diabetes, 0.7","Iterative − native, fully observed",-7.4,-8.0,-0.6
+5,"Diabetes, 0.7","Iterative − native, fully observed low",-9.0,-9.9,-0.9
+5,"Diabetes, 0.7","Iterative − native, fully observed high",-5.7,-6.2,-0.5
+5,"Diabetes, 0.7","Distilled − native, matched",-0.8,-1.0,-0.2
+5,"Diabetes, 0.7","Distilled − native, matched low",-1.1,-1.3,-0.2
+5,"Diabetes, 0.7","Distilled − native, matched high",-0.4,-0.8,-0.4
+5,"Diabetes, 0.7","Distilled − native, fully observed",-10.3,-10.8,-0.5
+5,"Diabetes, 0.7","Distilled − native, fully observed low",-11.8,-12.7,-0.9
+5,"Diabetes, 0.7","Distilled − native, fully observed high",-8.7,-9.0,-0.3
+5,"Diabetes, 0.5","Native, matched",77.0,77.5,0.5
+5,"Diabetes, 0.5","Native, link removed",88.1,88.8,0.7
+5,"Diabetes, 0.5","Native, fully observed",114.6,114.2,-0.4
+5,"Diabetes, 0.5","Iterative − native, fully observed",-22.7,-24.3,-1.6
+5,"Diabetes, 0.5","Iterative − native, fully observed low",-25.2,-27.2,-2.0
+5,"Diabetes, 0.5","Iterative − native, fully observed high",-20.2,-21.4,-1.2
+5,"Diabetes, 0.5","Distilled − native, matched",-0.1,0.1,0.2
+5,"Diabetes, 0.5","Distilled − native, matched low",-0.5,-0.2,0.3
+5,"Diabetes, 0.5","Distilled − native, matched high",0.4,0.4,0.0
+5,"Diabetes, 0.5","Distilled − native, fully observed",-26.5,-27.5,-1.0
+5,"Diabetes, 0.5","Distilled − native, fully observed low",-28.9,-30.6,-1.7
+5,"Diabetes, 0.5","Distilled − native, fully observed high",-24.2,-24.5,-0.3
+5,"Diabetes, 0.3","Native, matched",69.6,70.3,0.7
+5,"Diabetes, 0.3","Native, link removed",94.1,95.0,0.9
+5,"Diabetes, 0.3","Native, fully observed",152.3,152.9,0.6
+5,"Diabetes, 0.3","Iterative − native, fully observed",-47.9,-52.1,-4.2
+5,"Diabetes, 0.3","Iterative − native, fully observed low",-52.6,-58.4,-5.8
+5,"Diabetes, 0.3","Iterative − native, fully observed high",-43.3,-45.8,-2.5
+5,"Diabetes, 0.3","Distilled − native, matched",1.4,1.8,0.4
+5,"Diabetes, 0.3","Distilled − native, matched low",0.8,1.1,0.3
+5,"Diabetes, 0.3","Distilled − native, matched high",2.0,2.5,0.5
+5,"Diabetes, 0.3","Distilled − native, fully observed",-50.3,-54.8,-4.5
+5,"Diabetes, 0.3","Distilled − native, fully observed low",-54.4,-61.1,-6.7
+5,"Diabetes, 0.3","Distilled − native, fully observed high",-46.1,-48.5,-2.4
+6,"NHANES I, Native","AUROC, matched",0.91,0.912,0.002
+6,"NHANES I, Native","CITL, matched",-0.002,-0.003,-0.001
+6,"NHANES I, Native","ECE, matched",0.012,0.013,0.001
+6,"NHANES I, Native","AUROC, link removed",0.839,0.841,0.002
+6,"NHANES I, Native","CITL, link removed",-0.015,-0.016,-0.001
+6,"NHANES I, Native","ECE, link removed",0.044,0.042,-0.002
+6,"NHANES I, Native","AUROC, fully observed",0.873,0.872,-0.001
+6,"NHANES I, Native","CITL, fully observed",0.203,0.201,-0.002
+6,"NHANES I, Native","ECE, fully observed",0.203,0.201,-0.002
+6,"NHANES I, Iterative","AUROC, matched",0.895,0.892,-0.003
+6,"NHANES I, Iterative","CITL, matched",-0.002,-0.003,-0.001
+6,"NHANES I, Iterative","ECE, matched",0.012,0.013,0.001
+6,"NHANES I, Iterative","AUROC, link removed",0.863,0.866,0.003
+6,"NHANES I, Iterative","CITL, link removed",-0.008,-0.008,0.0
+6,"NHANES I, Iterative","ECE, link removed",0.024,0.02,-0.004
+6,"NHANES I, Iterative","AUROC, fully observed",0.874,0.872,-0.002
+6,"NHANES I, Iterative","CITL, fully observed",0.069,0.052,-0.017
+6,"NHANES I, Iterative","ECE, fully observed",0.07,0.055,-0.015
+6,"NHANES I, Distilled native","AUROC, matched",0.902,0.9,-0.002
+6,"NHANES I, Distilled native","CITL, matched",-0.002,-0.003,-0.001
+6,"NHANES I, Distilled native","ECE, matched",0.013,0.014,0.001
+6,"NHANES I, Distilled native","AUROC, link removed",0.867,0.87,0.003
+6,"NHANES I, Distilled native","CITL, link removed",-0.009,-0.008,0.001
+6,"NHANES I, Distilled native","ECE, link removed",0.019,0.018,-0.001
+6,"NHANES I, Distilled native","AUROC, fully observed",0.877,0.877,0.0
+6,"NHANES I, Distilled native","CITL, fully observed",0.082,0.067,-0.015
+6,"NHANES I, Distilled native","ECE, fully observed",0.082,0.068,-0.014
+6,"ICU, Native","AUROC, matched",0.879,0.879,0.0
+6,"ICU, Native","CITL, matched",-0.011,-0.012,-0.001
+6,"ICU, Native","ECE, matched",0.02,0.019,-0.001
+6,"ICU, Native","AUROC, link removed",0.795,0.797,0.002
+6,"ICU, Native","CITL, link removed",-0.023,-0.023,0.0
+6,"ICU, Native","ECE, link removed",0.047,0.048,0.001
+6,"ICU, Native","AUROC, fully observed",0.85,0.849,-0.001
+6,"ICU, Native","CITL, fully observed",0.112,0.11,-0.002
+6,"ICU, Native","ECE, fully observed",0.112,0.11,-0.002
+6,"ICU, Iterative","AUROC, matched",0.844,0.845,0.001
+6,"ICU, Iterative","CITL, matched",-0.011,-0.011,0.0
+6,"ICU, Iterative","ECE, matched",0.018,0.018,0.0
+6,"ICU, Iterative","AUROC, link removed",0.823,0.826,0.003
+6,"ICU, Iterative","CITL, link removed",-0.014,-0.014,0.0
+6,"ICU, Iterative","ECE, link removed",0.025,0.024,-0.001
+6,"ICU, Iterative","AUROC, fully observed",0.845,0.844,-0.001
+6,"ICU, Iterative","CITL, fully observed",0.006,0.005,-0.001
+6,"ICU, Iterative","ECE, fully observed",0.019,0.019,0.0
+6,"ICU, Distilled native","AUROC, matched",0.86,0.86,0.0
+6,"ICU, Distilled native","CITL, matched",-0.016,-0.016,0.0
+6,"ICU, Distilled native","ECE, matched",0.02,0.02,0.0
+6,"ICU, Distilled native","AUROC, link removed",0.826,0.828,0.002
+6,"ICU, Distilled native","CITL, link removed",-0.021,-0.021,0.0
+6,"ICU, Distilled native","ECE, link removed",0.026,0.024,-0.002
+6,"ICU, Distilled native","AUROC, fully observed",0.851,0.851,0.0
+6,"ICU, Distilled native","CITL, fully observed",0.019,0.017,-0.002
+6,"ICU, Distilled native","ECE, fully observed",0.023,0.021,-0.002
+6,"Diabetes, Native","AUROC, matched",0.737,0.726,-0.011
+6,"Diabetes, Native","CITL, matched",-0.003,-0.003,0.0
+6,"Diabetes, Native","ECE, matched",0.017,0.018,0.001
+6,"Diabetes, Native","AUROC, link removed",0.539,0.524,-0.015
+6,"Diabetes, Native","CITL, link removed",-0.005,-0.005,0.0
+6,"Diabetes, Native","ECE, link removed",0.06,0.061,0.001
+6,"Diabetes, Native","AUROC, fully observed",0.576,0.568,-0.008
+6,"Diabetes, Native","CITL, fully observed",0.153,0.153,0.0
+6,"Diabetes, Native","ECE, fully observed",0.153,0.153,0.0
+6,"Diabetes, Iterative","AUROC, matched",0.689,0.672,-0.017
+6,"Diabetes, Iterative","CITL, matched",-0.005,-0.005,0.0
+6,"Diabetes, Iterative","ECE, matched",0.017,0.017,0.0
+6,"Diabetes, Iterative","AUROC, link removed",0.546,0.538,-0.008
+6,"Diabetes, Iterative","CITL, link removed",-0.006,-0.006,0.0
+6,"Diabetes, Iterative","ECE, link removed",0.045,0.044,-0.001
+6,"Diabetes, Iterative","AUROC, fully observed",0.573,0.56,-0.013
+6,"Diabetes, Iterative","CITL, fully observed",0.068,0.057,-0.011
+6,"Diabetes, Iterative","ECE, fully observed",0.073,0.064,-0.009
+6,"Diabetes, Distilled native","AUROC, matched",0.725,0.708,-0.017
+6,"Diabetes, Distilled native","CITL, matched",-0.01,-0.011,-0.001
+6,"Diabetes, Distilled native","ECE, matched",0.014,0.014,0.0
+6,"Diabetes, Distilled native","AUROC, link removed",0.55,0.54,-0.01
+6,"Diabetes, Distilled native","CITL, link removed",-0.011,-0.011,0.0
+6,"Diabetes, Distilled native","ECE, link removed",0.038,0.036,-0.002
+6,"Diabetes, Distilled native","AUROC, fully observed",0.594,0.581,-0.013
+6,"Diabetes, Distilled native","CITL, fully observed",0.07,0.06,-0.01
+6,"Diabetes, Distilled native","ECE, fully observed",0.07,0.061,-0.009
+7,"NHANES I, 1",Pattern AUROC,0.65,0.648,-0.002
+7,"NHANES I, 1","Native, matched",125.7,125.9,0.2
+7,"NHANES I, 1","Native, link removed",126.3,126.5,0.2
+7,"NHANES I, 1","Native, fully observed",125.8,125.9,0.1
+7,"NHANES I, 1","Native, reversed",127.7,128.0,0.3
+7,"NHANES I, 1","Iterative − native, link removed",-0.2,0.2,0.4
+7,"NHANES I, 1","Iterative − native, link removed low",-1.1,-0.4,0.7
+7,"NHANES I, 1","Iterative − native, link removed high",0.7,0.8,0.1
+7,"NHANES I, 1","Iterative − native, reversed",-0.3,0.0,0.3
+7,"NHANES I, 1","Iterative − native, reversed low",-1.2,-0.4,0.8
+7,"NHANES I, 1","Iterative − native, reversed high",0.7,0.5,-0.2
+7,"NHANES I, 2",Pattern AUROC,0.69,0.687,-0.003
+7,"NHANES I, 2","Native, matched",125.7,125.5,-0.2
+7,"NHANES I, 2","Native, link removed",126.6,126.7,0.1
+7,"NHANES I, 2","Native, fully observed",125.9,125.7,-0.2
+7,"NHANES I, 2","Native, reversed",129.1,129.2,0.1
+7,"NHANES I, 2","Iterative − native, link removed",-0.6,0.4,1.0
+7,"NHANES I, 2","Iterative − native, link removed low",-1.5,-0.1,1.4
+7,"NHANES I, 2","Iterative − native, link removed high",0.4,0.9,0.5
+7,"NHANES I, 2","Iterative − native, reversed",-1.1,0.1,1.2
+7,"NHANES I, 2","Iterative − native, reversed low",-2.0,-0.6,1.4
+7,"NHANES I, 2","Iterative − native, reversed high",-0.1,0.8,0.9
+7,"NHANES I, 4",Pattern AUROC,0.713,0.711,-0.002
+7,"NHANES I, 4","Native, matched",125.5,125.6,0.1
+7,"NHANES I, 4","Native, link removed",127.1,127.4,0.3
+7,"NHANES I, 4","Native, fully observed",126.5,126.4,-0.1
+7,"NHANES I, 4","Native, reversed",130.8,131.4,0.6
+7,"NHANES I, 4","Iterative − native, link removed",-0.8,-0.2,0.6
+7,"NHANES I, 4","Iterative − native, link removed low",-1.7,-0.8,0.9
+7,"NHANES I, 4","Iterative − native, link removed high",0.1,0.5,0.4
+7,"NHANES I, 4","Iterative − native, reversed",-1.5,-1.2,0.3
+7,"NHANES I, 4","Iterative − native, reversed low",-2.3,-2.2,0.1
+7,"NHANES I, 4","Iterative − native, reversed high",-0.6,-0.3,0.3
+7,"ICU, 1",Pattern AUROC,0.708,0.707,-0.001
+7,"ICU, 1","Native, matched",92.4,93.0,0.6
+7,"ICU, 1","Native, link removed",97.3,97.3,0.0
+7,"ICU, 1","Native, fully observed",91.6,92.1,0.5
+7,"ICU, 1","Native, reversed",103.5,103.8,0.3
+7,"ICU, 1","Iterative − native, link removed",0.2,0.0,-0.2
+7,"ICU, 1","Iterative − native, link removed low",-0.5,-1.0,-0.5
+7,"ICU, 1","Iterative − native, link removed high",1.0,1.1,0.1
+7,"ICU, 1","Iterative − native, reversed",-2.3,-2.1,0.2
+7,"ICU, 1","Iterative − native, reversed low",-3.2,-3.5,-0.3
+7,"ICU, 1","Iterative − native, reversed high",-1.4,-0.7,0.7
+7,"ICU, 2",Pattern AUROC,0.72,0.718,-0.002
+7,"ICU, 2","Native, matched",91.6,91.8,0.2
+7,"ICU, 2","Native, link removed",99.2,98.7,-0.5
+7,"ICU, 2","Native, fully observed",91.4,91.8,0.4
+7,"ICU, 2","Native, reversed",110.8,110.7,-0.1
+7,"ICU, 2","Iterative − native, link removed",-1.3,-1.0,0.3
+7,"ICU, 2","Iterative − native, link removed low",-2.4,-1.8,0.6
+7,"ICU, 2","Iterative − native, link removed high",-0.2,-0.3,-0.1
+7,"ICU, 2","Iterative − native, reversed",-6.6,-5.9,0.7
+7,"ICU, 2","Iterative − native, reversed low",-8.1,-6.8,1.3
+7,"ICU, 2","Iterative − native, reversed high",-5.1,-5.0,0.1
+7,"ICU, 4",Pattern AUROC,0.729,0.728,-0.001
+7,"ICU, 4","Native, matched",91.4,91.5,0.1
+7,"ICU, 4","Native, link removed",100.4,100.4,0.0
+7,"ICU, 4","Native, fully observed",91.7,91.8,0.1
+7,"ICU, 4","Native, reversed",115.7,116.2,0.5
+7,"ICU, 4","Iterative − native, link removed",-1.6,-2.4,-0.8
+7,"ICU, 4","Iterative − native, link removed low",-2.3,-3.3,-1.0
+7,"ICU, 4","Iterative − native, link removed high",-0.9,-1.5,-0.6
+7,"ICU, 4","Iterative − native, reversed",-9.2,-9.7,-0.5
+7,"ICU, 4","Iterative − native, reversed low",-10.3,-10.8,-0.5
+7,"ICU, 4","Iterative − native, reversed high",-8.0,-8.6,-0.6
+7,"Diabetes, 1",Pattern AUROC,0.551,0.534,-0.017
+7,"Diabetes, 1","Native, matched",82.2,82.3,0.1
+7,"Diabetes, 1","Native, link removed",82.4,82.4,0.0
+7,"Diabetes, 1","Native, fully observed",82.6,82.8,0.2
+7,"Diabetes, 1","Native, reversed",82.6,82.7,0.1
+7,"Diabetes, 1","Iterative − native, link removed",-0.1,0.0,0.1
+7,"Diabetes, 1","Iterative − native, link removed low",-0.4,-0.3,0.1
+7,"Diabetes, 1","Iterative − native, link removed high",0.3,0.3,0.0
+7,"Diabetes, 1","Iterative − native, reversed",-0.1,-0.0,0.1
+7,"Diabetes, 1","Iterative − native, reversed low",-0.4,-0.3,0.1
+7,"Diabetes, 1","Iterative − native, reversed high",0.2,0.2,0.0
+7,"Diabetes, 2",Pattern AUROC,0.56,0.549,-0.011
+7,"Diabetes, 2","Native, matched",82.1,82.3,0.2
+7,"Diabetes, 2","Native, link removed",82.4,82.6,0.2
+7,"Diabetes, 2","Native, fully observed",82.6,83.2,0.6
+7,"Diabetes, 2","Native, reversed",82.8,83.3,0.5
+7,"Diabetes, 2","Iterative − native, link removed",-0.0,-0.1,-0.1
+7,"Diabetes, 2","Iterative − native, link removed low",-0.3,-0.5,-0.2
+7,"Diabetes, 2","Iterative − native, link removed high",0.3,0.3,0.0
+7,"Diabetes, 2","Iterative − native, reversed",-0.3,-0.6,-0.3
+7,"Diabetes, 2","Iterative − native, reversed low",-0.7,-0.9,-0.2
+7,"Diabetes, 2","Iterative − native, reversed high",0.2,-0.3,-0.5
+7,"Diabetes, 4",Pattern AUROC,0.567,0.554,-0.013
+7,"Diabetes, 4","Native, matched",82.3,82.3,0.0
+7,"Diabetes, 4","Native, link removed",82.5,82.8,0.3
+7,"Diabetes, 4","Native, fully observed",82.6,83.6,1.0
+7,"Diabetes, 4","Native, reversed",82.8,83.6,0.8
+7,"Diabetes, 4","Iterative − native, link removed",0.2,0.1,-0.1
+7,"Diabetes, 4","Iterative − native, link removed low",-0.2,-0.4,-0.2
+7,"Diabetes, 4","Iterative − native, link removed high",0.6,0.6,0.0
+7,"Diabetes, 4","Iterative − native, reversed",0.1,-0.4,-0.5
+7,"Diabetes, 4","Iterative − native, reversed low",-0.1,-0.6,-0.5
+7,"Diabetes, 4","Iterative − native, reversed high",0.4,-0.1,-0.5
+8,Pattern informativeness,"Spearman with debt, link removed",0.78,0.73,-0.05
+8,Pattern informativeness,"Spearman with debt, fully observed",0.62,0.59,-0.03
+8,Pattern informativeness,AUROC for a breaking configuration,0.81,0.83,0.02
+8,Missingness dividend,"Spearman with debt, link removed",0.73,0.73,0.0
+8,Missingness dividend,"Spearman with debt, fully observed",0.68,0.64,-0.04
+8,Missingness dividend,AUROC for a breaking configuration,0.9,0.83,-0.07
+8,Audit gap,"Spearman with debt, link removed",0.41,0.31,-0.1
+8,Audit gap,"Spearman with debt, fully observed",0.12,0.04,-0.08
+8,Audit gap,AUROC for a breaking configuration,0.63,0.64,0.01
+8,Audit excess,"Spearman with debt, link removed",0.73,0.68,-0.05
+8,Audit excess,"Spearman with debt, fully observed",0.53,0.47,-0.06
+8,Audit excess,AUROC for a breaking configuration,0.81,0.8,-0.01
+8,Audit drop,"Spearman with debt, link removed",0.76,0.73,-0.03
+8,Audit drop,"Spearman with debt, fully observed",0.54,0.52,-0.02
+8,Audit drop,AUROC for a breaking configuration,0.81,0.84,0.03
+9,"NHANES I, As collected",Native Brier,126.3,126.3,0.0
+9,"NHANES I, As collected",Native AUROC,0.875,0.875,0.0
+9,"NHANES I, As collected",Median,0.1,0.1,0.0
+9,"NHANES I, As collected",Median low,-0.1,-0.1,0.0
+9,"NHANES I, As collected",Median high,0.4,0.4,0.0
+9,"NHANES I, As collected",Iterative,-0.1,0.4,0.5
+9,"NHANES I, As collected",Iterative low,-0.6,-0.1,0.5
+9,"NHANES I, As collected",Iterative high,0.5,0.9,0.4
+9,"NHANES I, As collected",Native + masking,-0.3,-0.4,-0.1
+9,"NHANES I, As collected",Native + masking low,-0.6,-0.7,-0.1
+9,"NHANES I, As collected",Native + masking high,-0.0,-0.1,-0.1
+9,"NHANES I, As collected",Distilled native,-1.8,-1.7,0.1
+9,"NHANES I, As collected",Distilled native low,-2.3,-2.2,0.1
+9,"NHANES I, As collected",Distilled native high,-1.4,-1.3,0.1
+9,"NHANES I, More gaps",Native Brier,128.4,128.6,0.2
+9,"NHANES I, More gaps",Native AUROC,0.872,0.871,-0.001
+9,"NHANES I, More gaps",Median,-1.3,-1.3,0.0
+9,"NHANES I, More gaps",Median low,-1.8,-1.8,0.0
+9,"NHANES I, More gaps",Median high,-0.8,-0.8,0.0
+9,"NHANES I, More gaps",Iterative,-1.0,-0.9,0.1
+9,"NHANES I, More gaps",Iterative low,-1.6,-1.3,0.3
+9,"NHANES I, More gaps",Iterative high,-0.4,-0.4,0.0
+9,"NHANES I, More gaps",Native + masking,-1.5,-1.6,-0.1
+9,"NHANES I, More gaps",Native + masking low,-2.0,-2.2,-0.2
+9,"NHANES I, More gaps",Native + masking high,-1.0,-1.1,-0.1
+9,"NHANES I, More gaps",Distilled native,-2.7,-2.6,0.1
+9,"NHANES I, More gaps",Distilled native low,-3.3,-3.1,0.2
+9,"NHANES I, More gaps",Distilled native high,-2.2,-2.1,0.1
+9,"NHANES I, New gaps",Native Brier,170.6,169.7,-0.9
+9,"NHANES I, New gaps",Native AUROC,0.785,0.785,0.0
+9,"NHANES I, New gaps",Median,-14.5,-13.9,0.6
+9,"NHANES I, New gaps",Median low,-15.6,-15.1,0.5
+9,"NHANES I, New gaps",Median high,-13.3,-12.7,0.6
+9,"NHANES I, New gaps",Iterative,-24.2,-24.5,-0.3
+9,"NHANES I, New gaps",Iterative low,-25.7,-25.7,0.0
+9,"NHANES I, New gaps",Iterative high,-22.8,-23.2,-0.4
+9,"NHANES I, New gaps",Native + masking,-28.7,-28.0,0.7
+9,"NHANES I, New gaps",Native + masking low,-30.4,-29.3,1.1
+9,"NHANES I, New gaps",Native + masking high,-26.9,-26.6,0.3
+9,"NHANES I, New gaps",Distilled native,-26.0,-26.2,-0.2
+9,"NHANES I, New gaps",Distilled native low,-27.4,-27.4,0.0
+9,"NHANES I, New gaps",Distilled native high,-24.6,-25.0,-0.4
+9,"NHANES I, Panel off",Native Brier,127.0,127.0,0.0
+9,"NHANES I, Panel off",Native AUROC,0.874,0.874,0.0
+9,"NHANES I, Panel off",Median,-0.3,-0.3,0.0
+9,"NHANES I, Panel off",Median low,-0.5,-0.5,0.0
+9,"NHANES I, Panel off",Median high,-0.1,-0.1,0.0
+9,"NHANES I, Panel off",Iterative,-0.1,-0.0,0.1
+9,"NHANES I, Panel off",Iterative low,-0.6,-0.4,0.2
+9,"NHANES I, Panel off",Iterative high,0.3,0.4,0.1
+9,"NHANES I, Panel off",Native + masking,-0.3,-0.3,0.0
+9,"NHANES I, Panel off",Native + masking low,-0.5,-0.6,-0.1
+9,"NHANES I, Panel off",Native + masking high,-0.1,0.0,0.1
+9,"NHANES I, Panel off",Distilled native,-1.8,-2.1,-0.3
+9,"NHANES I, Panel off",Distilled native low,-2.2,-2.5,-0.3
+9,"NHANES I, Panel off",Distilled native high,-1.4,-1.7,-0.3
+9,"ICU, As collected",Native Brier,91.3,91.3,0.0
+9,"ICU, As collected",Native AUROC,0.857,0.856,-0.001
+9,"ICU, As collected",Median,0.5,0.4,-0.1
+9,"ICU, As collected",Median low,0.1,0.0,-0.1
+9,"ICU, As collected",Median high,0.9,0.8,-0.1
+9,"ICU, As collected",Iterative,1.6,1.3,-0.3
+9,"ICU, As collected",Iterative low,1.0,0.9,-0.1
+9,"ICU, As collected",Iterative high,2.1,1.7,-0.4
+9,"ICU, As collected",Native + masking,0.1,0.1,0.0
+9,"ICU, As collected",Native + masking low,-0.3,-0.3,0.0
+9,"ICU, As collected",Native + masking high,0.5,0.4,-0.1
+9,"ICU, As collected",Distilled native,0.1,0.1,0.0
+9,"ICU, As collected",Distilled native low,-0.3,-0.2,0.1
+9,"ICU, As collected",Distilled native high,0.6,0.4,-0.2
+9,"ICU, More gaps",Native Brier,102.0,102.1,0.1
+9,"ICU, More gaps",Native AUROC,0.805,0.804,-0.001
+9,"ICU, More gaps",Median,0.4,0.4,0.0
+9,"ICU, More gaps",Median low,-0.2,-0.3,-0.1
+9,"ICU, More gaps",Median high,1.0,1.2,0.2
+9,"ICU, More gaps",Iterative,-2.9,-2.8,0.1
+9,"ICU, More gaps",Iterative low,-3.7,-3.8,-0.1
+9,"ICU, More gaps",Iterative high,-2.1,-1.9,0.2
+9,"ICU, More gaps",Native + masking,-4.2,-4.2,0.0
+9,"ICU, More gaps",Native + masking low,-4.9,-5.0,-0.1
+9,"ICU, More gaps",Native + masking high,-3.5,-3.5,0.0
+9,"ICU, More gaps",Distilled native,-1.4,-1.2,0.2
+9,"ICU, More gaps",Distilled native low,-2.0,-2.0,0.0
+9,"ICU, More gaps",Distilled native high,-0.8,-0.3,0.5
+9,"ICU, New gaps",Native Brier,94.4,94.6,0.2
+9,"ICU, New gaps",Native AUROC,0.844,0.843,-0.001
+9,"ICU, New gaps",Median,-1.6,-1.8,-0.2
+9,"ICU, New gaps",Median low,-2.1,-2.3,-0.2
+9,"ICU, New gaps",Median high,-1.1,-1.4,-0.3
+9,"ICU, New gaps",Iterative,-0.8,-1.1,-0.3
+9,"ICU, New gaps",Iterative low,-1.5,-1.6,-0.1
+9,"ICU, New gaps",Iterative high,-0.1,-0.6,-0.5
+9,"ICU, New gaps",Native + masking,-2.3,-2.3,0.0
+9,"ICU, New gaps",Native + masking low,-2.9,-2.7,0.2
+9,"ICU, New gaps",Native + masking high,-1.6,-1.9,-0.3
+9,"ICU, New gaps",Distilled native,-2.1,-2.2,-0.1
+9,"ICU, New gaps",Distilled native low,-2.6,-2.5,0.1
+9,"ICU, New gaps",Distilled native high,-1.6,-1.8,-0.2
+9,"ICU, Panel off",Native Brier,93.1,93.0,-0.1
+9,"ICU, Panel off",Native AUROC,0.852,0.852,0.0
+9,"ICU, Panel off",Median,0.4,0.4,0.0
+9,"ICU, Panel off",Median low,-0.0,0.1,0.1
+9,"ICU, Panel off",Median high,0.8,0.8,0.0
+9,"ICU, Panel off",Iterative,0.5,0.4,-0.1
+9,"ICU, Panel off",Iterative low,-0.1,-0.1,0.0
+9,"ICU, Panel off",Iterative high,1.1,0.8,-0.3
+9,"ICU, Panel off",Native + masking,-0.3,-0.2,0.1
+9,"ICU, Panel off",Native + masking low,-0.7,-0.6,0.1
+9,"ICU, Panel off",Native + masking high,0.2,0.2,0.0
+9,"ICU, Panel off",Distilled native,-0.0,0.1,0.1
+9,"ICU, Panel off",Distilled native low,-0.4,-0.2,0.2
+9,"ICU, Panel off",Distilled native high,0.4,0.4,0.0
+9,"Diabetes, As collected",Native Brier,82.2,82.3,0.1
+9,"Diabetes, As collected",Native AUROC,0.58,0.573,-0.007
+9,"Diabetes, As collected",Median,-0.1,-0.0,0.1
+9,"Diabetes, As collected",Median low,-0.2,-0.2,0.0
+9,"Diabetes, As collected",Median high,0.1,0.1,0.0
+9,"Diabetes, As collected",Iterative,0.0,0.2,0.2
+9,"Diabetes, As collected",Iterative low,-0.1,-0.0,0.1
+9,"Diabetes, As collected",Iterative high,0.2,0.4,0.2
+9,"Diabetes, As collected",Native + masking,-0.3,-0.3,0.0
+9,"Diabetes, As collected",Native + masking low,-0.5,-0.4,0.1
+9,"Diabetes, As collected",Native + masking high,-0.2,-0.1,0.1
+9,"Diabetes, As collected",Distilled native,-1.2,-1.2,0.0
+9,"Diabetes, As collected",Distilled native low,-1.4,-1.4,0.0
+9,"Diabetes, As collected",Distilled native high,-1.1,-1.1,0.0
+9,"Diabetes, More gaps",Native Brier,82.6,82.6,0.0
+9,"Diabetes, More gaps",Native AUROC,0.572,0.566,-0.006
+9,"Diabetes, More gaps",Median,-0.4,-0.5,-0.1
+9,"Diabetes, More gaps",Median low,-0.6,-0.8,-0.2
+9,"Diabetes, More gaps",Median high,-0.2,-0.3,-0.1
+9,"Diabetes, More gaps",Iterative,-0.3,-0.0,0.3
+9,"Diabetes, More gaps",Iterative low,-0.6,-0.3,0.3
+9,"Diabetes, More gaps",Iterative high,0.0,0.3,0.3
+9,"Diabetes, More gaps",Native + masking,-0.7,-0.6,0.1
+9,"Diabetes, More gaps",Native + masking low,-1.0,-0.8,0.2
+9,"Diabetes, More gaps",Native + masking high,-0.4,-0.4,0.0
+9,"Diabetes, More gaps",Distilled native,-1.6,-1.6,0.0
+9,"Diabetes, More gaps",Distilled native low,-1.9,-1.8,0.1
+9,"Diabetes, More gaps",Distilled native high,-1.4,-1.3,0.1
+9,"Diabetes, New gaps",Native Brier,83.3,83.6,0.3
+9,"Diabetes, New gaps",Native AUROC,0.546,0.544,-0.002
+9,"Diabetes, New gaps",Median,-1.1,-1.4,-0.3
+9,"Diabetes, New gaps",Median low,-1.4,-1.7,-0.3
+9,"Diabetes, New gaps",Median high,-0.8,-1.2,-0.4
+9,"Diabetes, New gaps",Iterative,-0.3,-0.9,-0.6
+9,"Diabetes, New gaps",Iterative low,-0.7,-1.2,-0.5
+9,"Diabetes, New gaps",Iterative high,0.0,-0.6,-0.6
+9,"Diabetes, New gaps",Native + masking,-1.3,-1.4,-0.1
+9,"Diabetes, New gaps",Native + masking low,-1.6,-1.6,0.0
+9,"Diabetes, New gaps",Native + masking high,-1.0,-1.1,-0.1
+9,"Diabetes, New gaps",Distilled native,-2.0,-2.4,-0.4
+9,"Diabetes, New gaps",Distilled native low,-2.3,-2.6,-0.3
+9,"Diabetes, New gaps",Distilled native high,-1.7,-2.2,-0.5
+9,"Diabetes, Panel off",Native Brier,82.5,82.9,0.4
+9,"Diabetes, Panel off",Native AUROC,0.577,0.569,-0.008
+9,"Diabetes, Panel off",Median,-0.4,-0.8,-0.4
+9,"Diabetes, Panel off",Median low,-0.5,-1.3,-0.8
+9,"Diabetes, Panel off",Median high,-0.3,-0.3,0.0
+9,"Diabetes, Panel off",Iterative,-0.1,-0.1,0.0
+9,"Diabetes, Panel off",Iterative low,-0.3,-0.4,-0.1
+9,"Diabetes, Panel off",Iterative high,0.2,0.3,0.1
+9,"Diabetes, Panel off",Native + masking,-0.5,-0.7,-0.2
+9,"Diabetes, Panel off",Native + masking low,-0.7,-1.1,-0.4
+9,"Diabetes, Panel off",Native + masking high,-0.3,-0.2,0.1
+9,"Diabetes, Panel off",Distilled native,-1.6,-1.8,-0.2
+9,"Diabetes, Panel off",Distilled native low,-1.8,-2.2,-0.4
+9,"Diabetes, Panel off",Distilled native high,-1.4,-1.3,0.1
+10,Coronary care,Stays,1769.0,1769.0,0.0
+10,Coronary care,Deaths,12.7,12.7,0.0
+10,Coronary care,"Native, source units",92.5,92.5,0.0
+10,Coronary care,"Native, held-out unit",86.2,86.5,0.3
+10,Coronary care,Median,0.1,-0.1,-0.2
+10,Coronary care,Median low,-0.5,-0.6,-0.1
+10,Coronary care,Median high,0.7,0.4,-0.3
+10,Coronary care,Iterative,0.3,0.7,0.4
+10,Coronary care,Iterative low,-0.4,0.0,0.4
+10,Coronary care,Iterative high,0.9,1.4,0.5
+10,Coronary care,Native + masking,0.0,-0.3,-0.3
+10,Coronary care,Native + masking low,-0.6,-0.8,-0.2
+10,Coronary care,Native + masking high,0.7,0.3,-0.4
+10,Coronary care,Distilled native,-1.6,-2.4,-0.8
+10,Coronary care,Distilled native low,-2.3,-2.9,-0.6
+10,Coronary care,Distilled native high,-1.0,-1.9,-0.9
+10,Cardiac surgery recovery,Stays,2530.0,2530.0,0.0
+10,Cardiac surgery recovery,Deaths,4.9,4.9,0.0
+10,Cardiac surgery recovery,"Native, source units",105.9,106.0,0.1
+10,Cardiac surgery recovery,"Native, held-out unit",41.0,41.2,0.2
+10,Cardiac surgery recovery,Median,2.1,1.5,-0.6
+10,Cardiac surgery recovery,Median low,1.4,0.9,-0.5
+10,Cardiac surgery recovery,Median high,2.7,2.1,-0.6
+10,Cardiac surgery recovery,Iterative,1.1,1.6,0.5
+10,Cardiac surgery recovery,Iterative low,0.3,0.9,0.6
+10,Cardiac surgery recovery,Iterative high,2.0,2.3,0.3
+10,Cardiac surgery recovery,Native + masking,1.7,1.9,0.2
+10,Cardiac surgery recovery,Native + masking low,0.8,0.8,0.0
+10,Cardiac surgery recovery,Native + masking high,2.5,3.1,0.6
+10,Cardiac surgery recovery,Distilled native,0.9,1.1,0.2
+10,Cardiac surgery recovery,Distilled native low,0.3,0.4,0.1
+10,Cardiac surgery recovery,Distilled native high,1.5,1.7,0.2
+10,Medical,Stays,4293.0,4293.0,0.0
+10,Medical,Deaths,19.8,19.8,0.0
+10,Medical,"Native, source units",75.5,75.2,-0.3
+10,Medical,"Native, held-out unit",136.9,136.9,0.0
+10,Medical,Median,-1.0,-0.7,0.3
+10,Medical,Median low,-1.8,-1.4,0.4
+10,Medical,Median high,-0.2,0.0,0.2
+10,Medical,Iterative,0.4,0.9,0.5
+10,Medical,Iterative low,-0.6,0.5,1.1
+10,Medical,Iterative high,1.4,1.2,-0.2
+10,Medical,Native + masking,-1.0,-0.6,0.4
+10,Medical,Native + masking low,-1.9,-1.6,0.3
+10,Medical,Native + masking high,-0.1,0.4,0.5
+10,Medical,Distilled native,-0.2,-0.3,-0.1
+10,Medical,Distilled native low,-1.1,-1.1,0.0
+10,Medical,Distilled native high,0.7,0.4,-0.3
+10,Surgical,Stays,3408.0,3408.0,0.0
+10,Surgical,Deaths,14.9,14.9,0.0
+10,Surgical,"Native, source units",92.4,92.3,-0.1
+10,Surgical,"Native, held-out unit",103.6,103.5,-0.1
+10,Surgical,Median,0.7,0.8,0.1
+10,Surgical,Median low,-0.2,0.4,0.6
+10,Surgical,Median high,1.6,1.2,-0.4
+10,Surgical,Iterative,1.5,2.1,0.6
+10,Surgical,Iterative low,0.7,1.0,0.3
+10,Surgical,Iterative high,2.3,3.2,0.9
+10,Surgical,Native + masking,0.5,0.3,-0.2
+10,Surgical,Native + masking low,-0.3,-0.8,-0.5
+10,Surgical,Native + masking high,1.3,1.4,0.1
+10,Surgical,Distilled native,2.5,2.2,-0.3
+10,Surgical,Distilled native low,1.6,1.4,-0.2
+10,Surgical,Distilled native high,3.4,3.1,-0.3
+11,Native,"NHANES I, one row (ms)",0.42,0.4,-0.02
+11,Native,"NHANES I, ratio to native",1.0,1.0,0.0
+11,Native,"NHANES I, batch (µs per row)",17.5,13.8,-3.7
+11,Native,"ICU, one row (ms)",0.42,0.38,-0.04
+11,Native,"ICU, ratio to native",1.0,1.0,0.0
+11,Native,"ICU, batch (µs per row)",20.0,14.8,-5.2
+11,Native,"Diabetes, one row (ms)",0.55,0.37,-0.18
+11,Native,"Diabetes, ratio to native",1.0,1.0,0.0
+11,Native,"Diabetes, batch (µs per row)",16.6,11.5,-5.1
+11,Native + masking,"NHANES I, one row (ms)",0.43,0.4,-0.03
+11,Native + masking,"NHANES I, ratio to native",1.0,1.0,0.0
+11,Native + masking,"NHANES I, batch (µs per row)",18.5,13.5,-5.0
+11,Native + masking,"ICU, one row (ms)",0.43,0.35,-0.08
+11,Native + masking,"ICU, ratio to native",1.0,0.9,-0.1
+11,Native + masking,"ICU, batch (µs per row)",20.1,13.9,-6.2
+11,Native + masking,"Diabetes, one row (ms)",0.49,0.33,-0.16
+11,Native + masking,"Diabetes, ratio to native",0.9,0.9,0.0
+11,Native + masking,"Diabetes, batch (µs per row)",14.5,9.8,-4.7
+11,Distilled native,"NHANES I, one row (ms)",0.42,0.38,-0.04
+11,Distilled native,"NHANES I, ratio to native",1.0,0.9,-0.1
+11,Distilled native,"NHANES I, batch (µs per row)",22.9,17.0,-5.9
+11,Distilled native,"ICU, one row (ms)",0.41,0.38,-0.03
+11,Distilled native,"ICU, ratio to native",1.0,1.0,0.0
+11,Distilled native,"ICU, batch (µs per row)",24.1,18.9,-5.2
+11,Distilled native,"Diabetes, one row (ms)",0.5,0.4,-0.1
+11,Distilled native,"Diabetes, ratio to native",0.9,1.1,0.2
+11,Distilled native,"Diabetes, batch (µs per row)",20.1,14.6,-5.5
+11,Single-pass,"NHANES I, one row (ms)",0.55,0.66,0.11
+11,Single-pass,"NHANES I, ratio to native",1.3,1.7,0.4
+11,Single-pass,"NHANES I, batch (µs per row)",16.5,12.9,-3.6
+11,Single-pass,"ICU, one row (ms)",0.47,0.61,0.14
+11,Single-pass,"ICU, ratio to native",1.1,1.6,0.5
+11,Single-pass,"ICU, batch (µs per row)",17.2,14.2,-3.0
+11,Single-pass,"Diabetes, one row (ms)",0.54,0.6,0.06
+11,Single-pass,"Diabetes, ratio to native",1.0,1.6,0.6
+11,Single-pass,"Diabetes, batch (µs per row)",15.1,10.4,-4.7
+11,Median,"NHANES I, one row (ms)",0.63,0.44,-0.19
+11,Median,"NHANES I, ratio to native",1.5,1.1,-0.4
+11,Median,"NHANES I, batch (µs per row)",16.6,13.1,-3.5
+11,Median,"ICU, one row (ms)",0.62,0.32,-0.3
+11,Median,"ICU, ratio to native",1.5,0.8,-0.7
+11,Median,"ICU, batch (µs per row)",17.7,13.0,-4.7
+11,Median,"Diabetes, one row (ms)",0.78,0.39,-0.39
+11,Median,"Diabetes, ratio to native",1.4,1.0,-0.4
+11,Median,"Diabetes, batch (µs per row)",15.4,9.8,-5.6
+11,Median + indicator,"NHANES I, one row (ms)",0.93,0.43,-0.5
+11,Median + indicator,"NHANES I, ratio to native",2.2,1.1,-1.1
+11,Median + indicator,"NHANES I, batch (µs per row)",16.7,13.2,-3.5
+11,Median + indicator,"ICU, one row (ms)",0.75,0.39,-0.36
+11,Median + indicator,"ICU, ratio to native",1.8,1.0,-0.8
+11,Median + indicator,"ICU, batch (µs per row)",18.7,13.1,-5.6
+11,Median + indicator,"Diabetes, one row (ms)",0.78,0.43,-0.35
+11,Median + indicator,"Diabetes, ratio to native",1.4,1.1,-0.3
+11,Median + indicator,"Diabetes, batch (µs per row)",14.7,10.5,-4.2
+11,Iterative,"NHANES I, one row (ms)",10.15,9.01,-1.14
+11,Iterative,"NHANES I, ratio to native",24.0,22.6,-1.4
+11,Iterative,"NHANES I, batch (µs per row)",40.7,31.4,-9.3
+11,Iterative,"ICU, one row (ms)",8.76,7.07,-1.69
+11,Iterative,"ICU, ratio to native",20.7,18.6,-2.1
+11,Iterative,"ICU, batch (µs per row)",52.9,48.9,-4.0
+11,Iterative,"Diabetes, one row (ms)",2.87,3.34,0.47
+11,Iterative,"Diabetes, ratio to native",5.3,8.9,3.6
+11,Iterative,"Diabetes, batch (µs per row)",21.9,17.8,-4.1

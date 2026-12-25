@@ -1,0 +1,401 @@
+unit,stays,death_rate,seed,method,condition,brier,auroc,citl,ece
+Cardiac surgery recovery,2530,0.048617,0,Native,source units,106.463214,0.841712,-0.010419,0.026843
+Cardiac surgery recovery,2530,0.048617,0,Native + masking,source units,106.321287,0.839342,-0.005987,0.022296
+Cardiac surgery recovery,2530,0.048617,0,Median,source units,105.300716,0.844166,-0.012004,0.023939
+Cardiac surgery recovery,2530,0.048617,0,Iterative,source units,107.112995,0.834992,-0.012276,0.028919
+Cardiac surgery recovery,2530,0.048617,0,Distilled native,source units,105.906655,0.842023,-0.015767,0.019996
+Cardiac surgery recovery,2530,0.048617,0,Native,held-out unit,42.819385,0.847129,0.055575,0.055575
+Cardiac surgery recovery,2530,0.048617,0,Native + masking,held-out unit,43.762263,0.86649,0.065243,0.065243
+Cardiac surgery recovery,2530,0.048617,0,Median,held-out unit,43.676256,0.855135,0.057529,0.057529
+Cardiac surgery recovery,2530,0.048617,0,Iterative,held-out unit,42.522249,0.852432,0.052369,0.052369
+Cardiac surgery recovery,2530,0.048617,0,Distilled native,held-out unit,42.47574,0.856888,0.055812,0.055812
+Cardiac surgery recovery,2530,0.048617,1,Native,source units,103.770102,0.840878,-0.013864,0.018515
+Cardiac surgery recovery,2530,0.048617,1,Native + masking,source units,103.272452,0.841444,-0.007786,0.020112
+Cardiac surgery recovery,2530,0.048617,1,Median,source units,103.834692,0.837471,-0.01199,0.020046
+Cardiac surgery recovery,2530,0.048617,1,Iterative,source units,104.815189,0.830244,-0.011315,0.022646
+Cardiac surgery recovery,2530,0.048617,1,Distilled native,source units,103.710365,0.836508,-0.016654,0.026278
+Cardiac surgery recovery,2530,0.048617,1,Native,held-out unit,40.912742,0.865072,0.055183,0.055183
+Cardiac surgery recovery,2530,0.048617,1,Native + masking,held-out unit,44.019587,0.870283,0.069237,0.069237
+Cardiac surgery recovery,2530,0.048617,1,Median,held-out unit,44.25337,0.858478,0.063189,0.063189
+Cardiac surgery recovery,2530,0.048617,1,Iterative,held-out unit,43.863181,0.849197,0.065572,0.065572
+Cardiac surgery recovery,2530,0.048617,1,Distilled native,held-out unit,43.689148,0.856935,0.064203,0.064203
+Cardiac surgery recovery,2530,0.048617,2,Native,source units,103.398232,0.839699,-0.016269,0.018287
+Cardiac surgery recovery,2530,0.048617,2,Native + masking,source units,105.135919,0.836667,-0.011573,0.021304
+Cardiac surgery recovery,2530,0.048617,2,Median,source units,106.119062,0.83352,-0.013054,0.02502
+Cardiac surgery recovery,2530,0.048617,2,Iterative,source units,105.535979,0.837364,-0.013998,0.021931
+Cardiac surgery recovery,2530,0.048617,2,Distilled native,source units,104.726319,0.840541,-0.019802,0.021786
+Cardiac surgery recovery,2530,0.048617,2,Native,held-out unit,39.088821,0.873992,0.044094,0.044094
+Cardiac surgery recovery,2530,0.048617,2,Native + masking,held-out unit,40.510933,0.877485,0.053273,0.053273
+Cardiac surgery recovery,2530,0.048617,2,Median,held-out unit,39.883102,0.878143,0.047378,0.047378
+Cardiac surgery recovery,2530,0.048617,2,Iterative,held-out unit,41.370489,0.859016,0.048471,0.048471
+Cardiac surgery recovery,2530,0.048617,2,Distilled native,held-out unit,40.315159,0.870077,0.048923,0.048923
+Cardiac surgery recovery,2530,0.048617,3,Native,source units,104.899795,0.835187,-0.003782,0.022592
+Cardiac surgery recovery,2530,0.048617,3,Native + masking,source units,106.140892,0.832804,0.002759,0.018264
+Cardiac surgery recovery,2530,0.048617,3,Median,source units,105.038399,0.834659,-0.001778,0.020834
+Cardiac surgery recovery,2530,0.048617,3,Iterative,source units,105.267329,0.827444,-0.00319,0.016485
+Cardiac surgery recovery,2530,0.048617,3,Distilled native,source units,104.576824,0.832499,-0.006682,0.009419
+Cardiac surgery recovery,2530,0.048617,3,Native,held-out unit,41.926277,0.859651,0.06083,0.06083
+Cardiac surgery recovery,2530,0.048617,3,Native + masking,held-out unit,42.407031,0.863656,0.063479,0.063479
+Cardiac surgery recovery,2530,0.048617,3,Median,held-out unit,42.405768,0.86343,0.05906,0.05906
+Cardiac surgery recovery,2530,0.048617,3,Iterative,held-out unit,43.84017,0.853047,0.061459,0.061459
+Cardiac surgery recovery,2530,0.048617,3,Distilled native,held-out unit,43.254862,0.854419,0.064598,0.064598
+Cardiac surgery recovery,2530,0.048617,4,Native,source units,107.503015,0.834607,-0.021769,0.025379
+Cardiac surgery recovery,2530,0.048617,4,Native + masking,source units,107.661712,0.832889,-0.016168,0.027482
+Cardiac surgery recovery,2530,0.048617,4,Median,source units,106.62609,0.838375,-0.020473,0.024288
+Cardiac surgery recovery,2530,0.048617,4,Iterative,source units,108.071721,0.830911,-0.022808,0.025562
+Cardiac surgery recovery,2530,0.048617,4,Distilled native,source units,106.998451,0.835716,-0.026735,0.02717
+Cardiac surgery recovery,2530,0.048617,4,Native,held-out unit,40.81966,0.85935,0.054204,0.054204
+Cardiac surgery recovery,2530,0.048617,4,Native + masking,held-out unit,43.510809,0.854439,0.064092,0.064092
+Cardiac surgery recovery,2530,0.048617,4,Median,held-out unit,41.786689,0.858016,0.057574,0.057574
+Cardiac surgery recovery,2530,0.048617,4,Iterative,held-out unit,43.717088,0.85782,0.059871,0.059871
+Cardiac surgery recovery,2530,0.048617,4,Distilled native,held-out unit,41.896922,0.858441,0.058115,0.058115
+Cardiac surgery recovery,2530,0.048617,5,Native,source units,103.532923,0.844542,-0.010841,0.015977
+Cardiac surgery recovery,2530,0.048617,5,Native + masking,source units,102.573186,0.847406,-0.00879,0.015833
+Cardiac surgery recovery,2530,0.048617,5,Median,source units,104.254743,0.837617,-0.008994,0.017005
+Cardiac surgery recovery,2530,0.048617,5,Iterative,source units,105.530184,0.841688,-0.010107,0.019098
+Cardiac surgery recovery,2530,0.048617,5,Distilled native,source units,103.866481,0.845712,-0.014896,0.016597
+Cardiac surgery recovery,2530,0.048617,5,Native,held-out unit,40.017355,0.868348,0.048072,0.048072
+Cardiac surgery recovery,2530,0.048617,5,Native + masking,held-out unit,42.272257,0.861853,0.057635,0.057635
+Cardiac surgery recovery,2530,0.048617,5,Median,held-out unit,41.80447,0.859688,0.050149,0.050149
+Cardiac surgery recovery,2530,0.048617,5,Iterative,held-out unit,41.024926,0.862927,0.047501,0.047501
+Cardiac surgery recovery,2530,0.048617,5,Distilled native,held-out unit,40.291979,0.870192,0.048219,0.048219
+Cardiac surgery recovery,2530,0.048617,6,Native,source units,108.596285,0.829746,-0.011838,0.025628
+Cardiac surgery recovery,2530,0.048617,6,Native + masking,source units,107.600055,0.82981,-0.008074,0.022869
+Cardiac surgery recovery,2530,0.048617,6,Median,source units,107.899571,0.829,-0.011464,0.024664
+Cardiac surgery recovery,2530,0.048617,6,Iterative,source units,109.248826,0.825504,-0.014133,0.027011
+Cardiac surgery recovery,2530,0.048617,6,Distilled native,source units,107.632047,0.829105,-0.015039,0.018441
+Cardiac surgery recovery,2530,0.048617,6,Native,held-out unit,43.67315,0.861052,0.062907,0.062907
+Cardiac surgery recovery,2530,0.048617,6,Native + masking,held-out unit,49.113874,0.840377,0.0824,0.0824
+Cardiac surgery recovery,2530,0.048617,6,Median,held-out unit,45.449958,0.850872,0.066171,0.066171
+Cardiac surgery recovery,2530,0.048617,6,Iterative,held-out unit,44.526285,0.841371,0.061687,0.061687
+Cardiac surgery recovery,2530,0.048617,6,Distilled native,held-out unit,44.575918,0.851173,0.063953,0.063953
+Cardiac surgery recovery,2530,0.048617,7,Native,source units,107.219719,0.840639,-0.01409,0.028978
+Cardiac surgery recovery,2530,0.048617,7,Native + masking,source units,107.191434,0.8399,-0.010658,0.020967
+Cardiac surgery recovery,2530,0.048617,7,Median,source units,107.64209,0.834752,-0.012102,0.024212
+Cardiac surgery recovery,2530,0.048617,7,Iterative,source units,108.187575,0.831129,-0.014436,0.022996
+Cardiac surgery recovery,2530,0.048617,7,Distilled native,source units,107.628017,0.833714,-0.01821,0.020055
+Cardiac surgery recovery,2530,0.048617,7,Native,held-out unit,40.950168,0.866031,0.048057,0.048057
+Cardiac surgery recovery,2530,0.048617,7,Native + masking,held-out unit,40.711286,0.867044,0.052493,0.052493
+Cardiac surgery recovery,2530,0.048617,7,Median,held-out unit,41.986069,0.864464,0.052726,0.052726
+Cardiac surgery recovery,2530,0.048617,7,Iterative,held-out unit,41.896082,0.861447,0.049499,0.049499
+Cardiac surgery recovery,2530,0.048617,7,Distilled native,held-out unit,41.31355,0.867071,0.048118,0.048118
+Cardiac surgery recovery,2530,0.048617,8,Native,source units,109.689981,0.824249,-0.015192,0.029897
+Cardiac surgery recovery,2530,0.048617,8,Native + masking,source units,110.070369,0.822923,-0.009706,0.030156
+Cardiac surgery recovery,2530,0.048617,8,Median,source units,109.209743,0.826641,-0.012689,0.032493
+Cardiac surgery recovery,2530,0.048617,8,Iterative,source units,108.746093,0.824923,-0.014235,0.029996
+Cardiac surgery recovery,2530,0.048617,8,Distilled native,source units,109.010847,0.82285,-0.018329,0.026072
+Cardiac surgery recovery,2530,0.048617,8,Native,held-out unit,41.035721,0.872459,0.052465,0.052465
+Cardiac surgery recovery,2530,0.048617,8,Native + masking,held-out unit,42.362677,0.866227,0.061281,0.061281
+Cardiac surgery recovery,2530,0.048617,8,Median,held-out unit,43.01266,0.862282,0.054769,0.054769
+Cardiac surgery recovery,2530,0.048617,8,Iterative,held-out unit,43.020866,0.849943,0.055077,0.055077
+Cardiac surgery recovery,2530,0.048617,8,Distilled native,held-out unit,42.605303,0.858806,0.05619,0.05619
+Cardiac surgery recovery,2530,0.048617,9,Native,source units,104.638104,0.844795,-0.00811,0.02096
+Cardiac surgery recovery,2530,0.048617,9,Native + masking,source units,103.422089,0.843887,-0.002914,0.015254
+Cardiac surgery recovery,2530,0.048617,9,Median,source units,104.2779,0.846496,-0.006601,0.019862
+Cardiac surgery recovery,2530,0.048617,9,Iterative,source units,103.709444,0.847177,-0.00884,0.020513
+Cardiac surgery recovery,2530,0.048617,9,Distilled native,source units,102.72641,0.851419,-0.012363,0.019007
+Cardiac surgery recovery,2530,0.048617,9,Native,held-out unit,41.079288,0.865197,0.054504,0.054504
+Cardiac surgery recovery,2530,0.048617,9,Native + masking,held-out unit,42.818665,0.875076,0.061869,0.061869
+Cardiac surgery recovery,2530,0.048617,9,Median,held-out unit,42.726291,0.875779,0.058409,0.058409
+Cardiac surgery recovery,2530,0.048617,9,Iterative,held-out unit,42.581493,0.867426,0.054904,0.054904
+Cardiac surgery recovery,2530,0.048617,9,Distilled native,held-out unit,42.42345,0.868166,0.054528,0.054528
+Coronary care,1769,0.126625,0,Native,source units,95.269058,0.853397,-0.01326,0.028341
+Coronary care,1769,0.126625,0,Native + masking,source units,94.995138,0.851713,-0.008924,0.025545
+Coronary care,1769,0.126625,0,Median,source units,95.254791,0.850559,-0.012258,0.026915
+Coronary care,1769,0.126625,0,Iterative,source units,94.520622,0.846619,-0.010585,0.018078
+Coronary care,1769,0.126625,0,Distilled native,source units,94.46469,0.847281,-0.017135,0.023016
+Coronary care,1769,0.126625,0,Native,held-out unit,86.619171,0.830681,-0.01818,0.019085
+Coronary care,1769,0.126625,0,Native + masking,held-out unit,86.810088,0.824838,-0.011932,0.018707
+Coronary care,1769,0.126625,0,Median,held-out unit,87.6327,0.82383,-0.011715,0.016115
+Coronary care,1769,0.126625,0,Iterative,held-out unit,87.597085,0.828187,-0.008486,0.015919
+Coronary care,1769,0.126625,0,Distilled native,held-out unit,84.722342,0.832989,-0.013802,0.017478
+Coronary care,1769,0.126625,1,Native,source units,89.333087,0.865736,-0.014007,0.017846
+Coronary care,1769,0.126625,1,Native + masking,source units,89.23805,0.866842,-0.009602,0.014443
+Coronary care,1769,0.126625,1,Median,source units,91.44645,0.857997,-0.012926,0.01543
+Coronary care,1769,0.126625,1,Iterative,source units,91.262898,0.853789,-0.010556,0.015562
+Coronary care,1769,0.126625,1,Distilled native,source units,90.12363,0.862022,-0.015819,0.019594
+Coronary care,1769,0.126625,1,Native,held-out unit,86.287049,0.835651,-0.008552,0.016322
+Coronary care,1769,0.126625,1,Native + masking,held-out unit,85.638044,0.835102,-0.001034,0.012599
+Coronary care,1769,0.126625,1,Median,held-out unit,86.235567,0.83774,-0.001228,0.016269
+Coronary care,1769,0.126625,1,Iterative,held-out unit,86.942038,0.830123,-0.001937,0.018886
+Coronary care,1769,0.126625,1,Distilled native,held-out unit,83.208218,0.841095,-0.005387,0.023918
+Coronary care,1769,0.126625,2,Native,source units,96.485731,0.846548,-0.012558,0.027675
+Coronary care,1769,0.126625,2,Native + masking,source units,95.719199,0.849044,-0.007357,0.027691
+Coronary care,1769,0.126625,2,Median,source units,96.728372,0.8381,-0.008676,0.026006
+Coronary care,1769,0.126625,2,Iterative,source units,98.199175,0.8327,-0.010571,0.027525
+Coronary care,1769,0.126625,2,Distilled native,source units,96.795813,0.838966,-0.015814,0.022614
+Coronary care,1769,0.126625,2,Native,held-out unit,85.016765,0.841834,-0.008248,0.017559
+Coronary care,1769,0.126625,2,Native + masking,held-out unit,84.92519,0.836142,0.000482,0.02355
+Coronary care,1769,0.126625,2,Median,held-out unit,84.379959,0.842187,-0.000728,0.018955
+Coronary care,1769,0.126625,2,Iterative,held-out unit,87.688795,0.823445,0.010887,0.027083
+Coronary care,1769,0.126625,2,Distilled native,held-out unit,83.039714,0.841724,-0.003512,0.0217
+Coronary care,1769,0.126625,3,Native,source units,93.258971,0.854852,-0.01045,0.021791
+Coronary care,1769,0.126625,3,Native + masking,source units,94.691967,0.849759,-0.006679,0.022367
+Coronary care,1769,0.126625,3,Median,source units,95.287574,0.846629,-0.008617,0.027351
+Coronary care,1769,0.126625,3,Iterative,source units,95.752033,0.842631,-0.011548,0.025109
+Coronary care,1769,0.126625,3,Distilled native,source units,94.261052,0.848066,-0.016316,0.021309
+Coronary care,1769,0.126625,3,Native,held-out unit,86.530472,0.835879,-0.01354,0.017334
+Coronary care,1769,0.126625,3,Native + masking,held-out unit,86.989236,0.829961,-0.007779,0.015753
+Coronary care,1769,0.126625,3,Median,held-out unit,85.361554,0.830661,-0.006576,0.020936
+Coronary care,1769,0.126625,3,Iterative,held-out unit,85.904184,0.827551,-0.003567,0.016315
+Coronary care,1769,0.126625,3,Distilled native,held-out unit,83.45838,0.83711,-0.006168,0.017988
+Coronary care,1769,0.126625,4,Native,source units,91.521155,0.860852,-0.01594,0.021482
+Coronary care,1769,0.126625,4,Native + masking,source units,90.878945,0.863962,-0.011991,0.017603
+Coronary care,1769,0.126625,4,Median,source units,91.986211,0.859101,-0.015263,0.023609
+Coronary care,1769,0.126625,4,Iterative,source units,93.645831,0.857578,-0.015463,0.023859
+Coronary care,1769,0.126625,4,Distilled native,source units,91.616489,0.863927,-0.021186,0.025179
+Coronary care,1769,0.126625,4,Native,held-out unit,87.047476,0.828092,-0.013917,0.019298
+Coronary care,1769,0.126625,4,Native + masking,held-out unit,87.335977,0.830172,-0.007679,0.01553
+Coronary care,1769,0.126625,4,Median,held-out unit,86.631272,0.831831,-0.009705,0.022241
+Coronary care,1769,0.126625,4,Iterative,held-out unit,87.650289,0.825139,-0.004635,0.017145
+Coronary care,1769,0.126625,4,Distilled native,held-out unit,84.974262,0.832339,-0.01312,0.023153
+Coronary care,1769,0.126625,5,Native,source units,93.299065,0.855637,-0.015752,0.021996
+Coronary care,1769,0.126625,5,Native + masking,source units,93.489333,0.858116,-0.012709,0.022413
+Coronary care,1769,0.126625,5,Median,source units,94.712736,0.852287,-0.013532,0.030176
+Coronary care,1769,0.126625,5,Iterative,source units,94.613259,0.850151,-0.017007,0.031423
+Coronary care,1769,0.126625,5,Distilled native,source units,94.503556,0.852234,-0.020866,0.024024
+Coronary care,1769,0.126625,5,Native,held-out unit,85.294634,0.832299,-0.007106,0.017421
+Coronary care,1769,0.126625,5,Native + masking,held-out unit,84.846811,0.832466,-0.004626,0.012941
+Coronary care,1769,0.126625,5,Median,held-out unit,86.078292,0.829802,-0.002936,0.01559
+Coronary care,1769,0.126625,5,Iterative,held-out unit,85.777637,0.824471,-0.006428,0.020254
+Coronary care,1769,0.126625,5,Distilled native,held-out unit,82.538622,0.835122,-0.011409,0.025737
+Coronary care,1769,0.126625,6,Native,source units,89.016069,0.867401,-0.009591,0.014398
+Coronary care,1769,0.126625,6,Native + masking,source units,89.696715,0.86594,-0.003076,0.013517
+Coronary care,1769,0.126625,6,Median,source units,90.949082,0.864454,-0.009043,0.018965
+Coronary care,1769,0.126625,6,Iterative,source units,94.030286,0.855129,-0.011085,0.02156
+Coronary care,1769,0.126625,6,Distilled native,source units,90.567619,0.862688,-0.014173,0.015255
+Coronary care,1769,0.126625,6,Native,held-out unit,86.403018,0.827075,-0.008144,0.015999
+Coronary care,1769,0.126625,6,Native + masking,held-out unit,86.794789,0.829626,-0.002581,0.018272
+Coronary care,1769,0.126625,6,Median,held-out unit,86.460636,0.829831,-0.00443,0.018519
+Coronary care,1769,0.126625,6,Iterative,held-out unit,87.373339,0.824957,-0.000834,0.021251
+Coronary care,1769,0.126625,6,Distilled native,held-out unit,85.046763,0.832021,-0.009419,0.01884
+Coronary care,1769,0.126625,7,Native,source units,91.845099,0.862325,-0.009129,0.026012
+Coronary care,1769,0.126625,7,Native + masking,source units,91.567345,0.865667,-0.004942,0.019221
+Coronary care,1769,0.126625,7,Median,source units,92.529345,0.858747,-0.007225,0.020385
+Coronary care,1769,0.126625,7,Iterative,source units,93.452605,0.85383,-0.007085,0.025788
+Coronary care,1769,0.126625,7,Distilled native,source units,92.569454,0.85994,-0.011756,0.019767
+Coronary care,1769,0.126625,7,Native,held-out unit,87.716216,0.824552,-0.010861,0.019563
+Coronary care,1769,0.126625,7,Native + masking,held-out unit,85.749416,0.83153,-0.005497,0.019083
+Coronary care,1769,0.126625,7,Median,held-out unit,86.892009,0.829378,-0.002177,0.019355
+Coronary care,1769,0.126625,7,Iterative,held-out unit,88.327272,0.819637,-0.009686,0.022629
+Coronary care,1769,0.126625,7,Distilled native,held-out unit,84.925197,0.828921,-0.011356,0.016695
+Coronary care,1769,0.126625,8,Native,source units,93.421887,0.852288,-0.006531,0.023496
+Coronary care,1769,0.126625,8,Native + masking,source units,93.03617,0.854953,-0.000877,0.024025
+Coronary care,1769,0.126625,8,Median,source units,93.723314,0.850519,-0.004094,0.02241
+Coronary care,1769,0.126625,8,Iterative,source units,91.725549,0.851828,-0.007675,0.02012
+Coronary care,1769,0.126625,8,Distilled native,source units,91.447489,0.855437,-0.012041,0.018495
+Coronary care,1769,0.126625,8,Native,held-out unit,87.988267,0.824801,-0.013685,0.01939
+Coronary care,1769,0.126625,8,Native + masking,held-out unit,87.338554,0.828277,-0.008298,0.018167
+Coronary care,1769,0.126625,8,Median,held-out unit,88.804246,0.825589,-0.009991,0.024161
+Coronary care,1769,0.126625,8,Iterative,held-out unit,87.462224,0.829935,-0.006888,0.016243
+Coronary care,1769,0.126625,8,Distilled native,held-out unit,84.6804,0.835524,-0.014429,0.020067
+Coronary care,1769,0.126625,9,Native,source units,91.253337,0.858145,-0.010377,0.017238
+Coronary care,1769,0.126625,9,Native + masking,source units,92.727065,0.853776,-0.006485,0.020839
+Coronary care,1769,0.126625,9,Median,source units,92.868684,0.85337,-0.008883,0.019655
+Coronary care,1769,0.126625,9,Iterative,source units,93.497264,0.850974,-0.012974,0.022783
+Coronary care,1769,0.126625,9,Distilled native,source units,92.478807,0.855237,-0.014424,0.016442
+Coronary care,1769,0.126625,9,Native,held-out unit,86.160379,0.826188,-0.020826,0.022998
+Coronary care,1769,0.126625,9,Native + masking,held-out unit,85.972788,0.821963,-0.017199,0.017246
+Coronary care,1769,0.126625,9,Median,held-out unit,85.571857,0.831498,-0.015054,0.021727
+Coronary care,1769,0.126625,9,Iterative,held-out unit,87.40138,0.817415,-0.012289,0.021518
+Coronary care,1769,0.126625,9,Distilled native,held-out unit,84.637234,0.828904,-0.017804,0.022024
+Medical,4293,0.198463,0,Native,source units,77.360729,0.857935,-0.02322,0.031893
+Medical,4293,0.198463,0,Native + masking,source units,76.892685,0.856608,-0.021919,0.026016
+Medical,4293,0.198463,0,Median,source units,77.490601,0.851375,-0.021359,0.02983
+Medical,4293,0.198463,0,Iterative,source units,78.226431,0.852176,-0.021634,0.026613
+Medical,4293,0.198463,0,Distilled native,source units,77.330088,0.858156,-0.027223,0.02775
+Medical,4293,0.198463,0,Native,held-out unit,137.743198,0.792179,-0.045384,0.076367
+Medical,4293,0.198463,0,Native + masking,held-out unit,136.99261,0.785435,-0.040517,0.067905
+Medical,4293,0.198463,0,Median,held-out unit,137.711898,0.786147,-0.048262,0.077467
+Medical,4293,0.198463,0,Iterative,held-out unit,139.08471,0.780429,-0.045032,0.072964
+Medical,4293,0.198463,0,Distilled native,held-out unit,136.532684,0.781995,-0.055473,0.074322
+Medical,4293,0.198463,1,Native,source units,79.926422,0.849106,-0.019469,0.037333
+Medical,4293,0.198463,1,Native + masking,source units,80.547437,0.85203,-0.014787,0.035849
+Medical,4293,0.198463,1,Median,source units,79.490644,0.8525,-0.017442,0.031617
+Medical,4293,0.198463,1,Iterative,source units,80.792963,0.842857,-0.018095,0.038188
+Medical,4293,0.198463,1,Distilled native,source units,78.696981,0.853709,-0.022838,0.032148
+Medical,4293,0.198463,1,Native,held-out unit,139.717905,0.780841,-0.045795,0.078662
+Medical,4293,0.198463,1,Native + masking,held-out unit,139.26348,0.77912,-0.039615,0.071684
+Medical,4293,0.198463,1,Median,held-out unit,138.935402,0.780392,-0.048764,0.073787
+Medical,4293,0.198463,1,Iterative,held-out unit,140.055034,0.778953,-0.043091,0.077739
+Medical,4293,0.198463,1,Distilled native,held-out unit,138.131389,0.779929,-0.055649,0.073634
+Medical,4293,0.198463,2,Native,source units,74.286309,0.867439,-0.019048,0.02386
+Medical,4293,0.198463,2,Native + masking,source units,76.24591,0.86461,-0.014533,0.025312
+Medical,4293,0.198463,2,Median,source units,77.01117,0.862089,-0.017142,0.026964
+Medical,4293,0.198463,2,Iterative,source units,74.989669,0.864614,-0.020697,0.024151
+Medical,4293,0.198463,2,Distilled native,source units,74.208849,0.870664,-0.022351,0.022793
+Medical,4293,0.198463,2,Native,held-out unit,135.725222,0.789788,-0.040662,0.067004
+Medical,4293,0.198463,2,Native + masking,held-out unit,135.496948,0.78351,-0.03748,0.064268
+Medical,4293,0.198463,2,Median,held-out unit,136.023483,0.785949,-0.044996,0.070399
+Medical,4293,0.198463,2,Iterative,held-out unit,137.277409,0.777225,-0.053576,0.071024
+Medical,4293,0.198463,2,Distilled native,held-out unit,136.149441,0.778677,-0.054681,0.066421
+Medical,4293,0.198463,3,Native,source units,74.560582,0.876894,-0.015601,0.029555
+Medical,4293,0.198463,3,Native + masking,source units,75.527764,0.869941,-0.012431,0.024884
+Medical,4293,0.198463,3,Median,source units,76.696752,0.86962,-0.015259,0.025566
+Medical,4293,0.198463,3,Iterative,source units,75.52198,0.866996,-0.015212,0.028656
+Medical,4293,0.198463,3,Distilled native,source units,75.409845,0.870471,-0.021668,0.023064
+Medical,4293,0.198463,3,Native,held-out unit,136.256506,0.793051,-0.041719,0.072645
+Medical,4293,0.198463,3,Native + masking,held-out unit,135.520326,0.785708,-0.033628,0.06735
+Medical,4293,0.198463,3,Median,held-out unit,136.04379,0.786666,-0.045699,0.066846
+Medical,4293,0.198463,3,Iterative,held-out unit,137.868732,0.77564,-0.045438,0.06931
+Medical,4293,0.198463,3,Distilled native,held-out unit,137.030522,0.779238,-0.054171,0.068437
+Medical,4293,0.198463,4,Native,source units,73.62043,0.867583,-0.023006,0.024427
+Medical,4293,0.198463,4,Native + masking,source units,74.218364,0.868075,-0.019257,0.025972
+Medical,4293,0.198463,4,Median,source units,72.223435,0.874826,-0.018425,0.021938
+Medical,4293,0.198463,4,Iterative,source units,73.943815,0.8726,-0.022927,0.024131
+Medical,4293,0.198463,4,Distilled native,source units,72.611409,0.875865,-0.025895,0.026295
+Medical,4293,0.198463,4,Native,held-out unit,136.632921,0.786404,-0.053892,0.070606
+Medical,4293,0.198463,4,Native + masking,held-out unit,138.48897,0.781463,-0.048064,0.07003
+Medical,4293,0.198463,4,Median,held-out unit,136.403638,0.785053,-0.052922,0.073984
+Medical,4293,0.198463,4,Iterative,held-out unit,137.410921,0.77721,-0.048125,0.068743
+Medical,4293,0.198463,4,Distilled native,held-out unit,136.80315,0.782768,-0.063566,0.071741
+Medical,4293,0.198463,5,Native,source units,72.142568,0.886883,-0.016395,0.025215
+Medical,4293,0.198463,5,Native + masking,source units,71.00171,0.883217,-0.015478,0.017895
+Medical,4293,0.198463,5,Median,source units,72.62371,0.88757,-0.016421,0.0216
+Medical,4293,0.198463,5,Iterative,source units,75.473637,0.876891,-0.018955,0.026573
+Medical,4293,0.198463,5,Distilled native,source units,71.414574,0.890136,-0.023254,0.024068
+Medical,4293,0.198463,5,Native,held-out unit,137.608974,0.787202,-0.040051,0.067565
+Medical,4293,0.198463,5,Native + masking,held-out unit,135.99022,0.782413,-0.039858,0.062583
+Medical,4293,0.198463,5,Median,held-out unit,137.045994,0.785296,-0.040843,0.067568
+Medical,4293,0.198463,5,Iterative,held-out unit,137.831605,0.782533,-0.044331,0.069013
+Medical,4293,0.198463,5,Distilled native,held-out unit,136.67355,0.784644,-0.052896,0.06794
+Medical,4293,0.198463,6,Native,source units,73.19814,0.877023,-0.010637,0.019875
+Medical,4293,0.198463,6,Native + masking,source units,72.557518,0.878344,-0.008179,0.019354
+Medical,4293,0.198463,6,Median,source units,73.54145,0.873588,-0.010885,0.017388
+Medical,4293,0.198463,6,Iterative,source units,74.170098,0.871565,-0.009384,0.020359
+Medical,4293,0.198463,6,Distilled native,source units,71.734777,0.881775,-0.013429,0.015769
+Medical,4293,0.198463,6,Native,held-out unit,135.393023,0.790168,-0.044193,0.066383
+Medical,4293,0.198463,6,Native + masking,held-out unit,134.381278,0.784875,-0.036045,0.067646
+Medical,4293,0.198463,6,Median,held-out unit,135.176378,0.783144,-0.045131,0.067676
+Medical,4293,0.198463,6,Iterative,held-out unit,136.362106,0.782761,-0.040274,0.070662
+Medical,4293,0.198463,6,Distilled native,held-out unit,136.332988,0.779482,-0.049264,0.068711
+Medical,4293,0.198463,7,Native,source units,74.452622,0.871438,-0.0178,0.026213
+Medical,4293,0.198463,7,Native + masking,source units,74.057378,0.876115,-0.01298,0.021058
+Medical,4293,0.198463,7,Median,source units,74.846629,0.867231,-0.014366,0.027557
+Medical,4293,0.198463,7,Iterative,source units,76.33423,0.864642,-0.01691,0.027343
+Medical,4293,0.198463,7,Distilled native,source units,74.25442,0.871111,-0.021212,0.024256
+Medical,4293,0.198463,7,Native,held-out unit,137.680142,0.792683,-0.048192,0.075183
+Medical,4293,0.198463,7,Native + masking,held-out unit,135.809543,0.792505,-0.041206,0.065812
+Medical,4293,0.198463,7,Median,held-out unit,134.455089,0.795746,-0.050258,0.06702
+Medical,4293,0.198463,7,Iterative,held-out unit,138.249857,0.780595,-0.04523,0.071217
+Medical,4293,0.198463,7,Distilled native,held-out unit,136.724095,0.786304,-0.052684,0.073047
+Medical,4293,0.198463,8,Native,source units,77.312917,0.859623,-0.010438,0.029686
+Medical,4293,0.198463,8,Native + masking,source units,76.86814,0.859235,-0.007726,0.026547
+Medical,4293,0.198463,8,Median,source units,77.292386,0.858088,-0.009412,0.027281
+Medical,4293,0.198463,8,Iterative,source units,80.160404,0.847004,-0.012462,0.032332
+Medical,4293,0.198463,8,Distilled native,source units,78.011839,0.858728,-0.016185,0.031396
+Medical,4293,0.198463,8,Native,held-out unit,135.134403,0.79741,-0.039221,0.069823
+Medical,4293,0.198463,8,Native + masking,held-out unit,136.467317,0.787245,-0.035081,0.065078
+Medical,4293,0.198463,8,Median,held-out unit,134.712371,0.791248,-0.043748,0.064582
+Medical,4293,0.198463,8,Iterative,held-out unit,136.001432,0.784279,-0.046009,0.066165
+Medical,4293,0.198463,8,Distilled native,held-out unit,136.035151,0.784422,-0.050701,0.068917
+Medical,4293,0.198463,9,Native,source units,75.025626,0.872971,-0.014916,0.023725
+Medical,4293,0.198463,9,Native + masking,source units,74.620259,0.865424,-0.012597,0.022653
+Medical,4293,0.198463,9,Median,source units,74.876998,0.869655,-0.012108,0.023389
+Medical,4293,0.198463,9,Iterative,source units,74.886375,0.866116,-0.016762,0.021315
+Medical,4293,0.198463,9,Distilled native,source units,73.445416,0.873401,-0.018668,0.026186
+Medical,4293,0.198463,9,Native,held-out unit,137.312255,0.787746,-0.040879,0.071966
+Medical,4293,0.198463,9,Native + masking,held-out unit,134.774388,0.789109,-0.042608,0.064627
+Medical,4293,0.198463,9,Median,held-out unit,135.813055,0.785821,-0.041038,0.065882
+Medical,4293,0.198463,9,Iterative,held-out unit,137.957222,0.780675,-0.044048,0.07179
+Medical,4293,0.198463,9,Distilled native,held-out unit,135.562814,0.784611,-0.052217,0.069453
+Surgical,3408,0.149061,0,Native,source units,90.658228,0.85345,-0.015142,0.020404
+Surgical,3408,0.149061,0,Native + masking,source units,90.362546,0.851828,-0.009216,0.015561
+Surgical,3408,0.149061,0,Median,source units,91.399484,0.850025,-0.012689,0.021413
+Surgical,3408,0.149061,0,Iterative,source units,93.912944,0.845262,-0.017173,0.027421
+Surgical,3408,0.149061,0,Distilled native,source units,89.87182,0.853596,-0.019658,0.020268
+Surgical,3408,0.149061,0,Native,held-out unit,104.0939,0.833015,-0.047625,0.047746
+Surgical,3408,0.149061,0,Native + masking,held-out unit,102.267884,0.840721,-0.042146,0.04315
+Surgical,3408,0.149061,0,Median,held-out unit,104.923704,0.825117,-0.046874,0.04701
+Surgical,3408,0.149061,0,Iterative,held-out unit,106.178323,0.824813,-0.049329,0.050305
+Surgical,3408,0.149061,0,Distilled native,held-out unit,105.862792,0.832013,-0.052336,0.053383
+Surgical,3408,0.149061,1,Native,source units,94.271665,0.834662,-0.025093,0.033948
+Surgical,3408,0.149061,1,Native + masking,source units,93.15855,0.836074,-0.019648,0.026695
+Surgical,3408,0.149061,1,Median,source units,94.482283,0.831762,-0.024563,0.030076
+Surgical,3408,0.149061,1,Iterative,source units,95.237056,0.827416,-0.022707,0.032607
+Surgical,3408,0.149061,1,Distilled native,source units,94.09214,0.838781,-0.029357,0.029357
+Surgical,3408,0.149061,1,Native,held-out unit,104.20631,0.830337,-0.046736,0.046863
+Surgical,3408,0.149061,1,Native + masking,held-out unit,103.511001,0.835501,-0.043308,0.044109
+Surgical,3408,0.149061,1,Median,held-out unit,103.791437,0.832108,-0.047659,0.048387
+Surgical,3408,0.149061,1,Iterative,held-out unit,105.160773,0.826624,-0.047337,0.048044
+Surgical,3408,0.149061,1,Distilled native,held-out unit,105.40976,0.832552,-0.052034,0.052754
+Surgical,3408,0.149061,2,Native,source units,91.319171,0.855202,-0.017278,0.023378
+Surgical,3408,0.149061,2,Native + masking,source units,91.606127,0.856366,-0.013604,0.022572
+Surgical,3408,0.149061,2,Median,source units,91.41731,0.853041,-0.016853,0.022439
+Surgical,3408,0.149061,2,Iterative,source units,92.562251,0.847694,-0.019808,0.027143
+Surgical,3408,0.149061,2,Distilled native,source units,91.336655,0.855432,-0.023592,0.02558
+Surgical,3408,0.149061,2,Native,held-out unit,103.295931,0.839048,-0.051437,0.052178
+Surgical,3408,0.149061,2,Native + masking,held-out unit,105.982353,0.825043,-0.050035,0.051319
+Surgical,3408,0.149061,2,Median,held-out unit,104.492763,0.828763,-0.04986,0.050337
+Surgical,3408,0.149061,2,Iterative,held-out unit,107.168593,0.815145,-0.051486,0.051692
+Surgical,3408,0.149061,2,Distilled native,held-out unit,107.527264,0.826309,-0.055935,0.056845
+Surgical,3408,0.149061,3,Native,source units,92.495392,0.849315,-0.013746,0.024877
+Surgical,3408,0.149061,3,Native + masking,source units,90.763813,0.852728,-0.010749,0.020347
+Surgical,3408,0.149061,3,Median,source units,91.456813,0.84715,-0.011715,0.022461
+Surgical,3408,0.149061,3,Iterative,source units,93.526588,0.836999,-0.012499,0.023419
+Surgical,3408,0.149061,3,Distilled native,source units,91.59853,0.849039,-0.017819,0.024815
+Surgical,3408,0.149061,3,Native,held-out unit,101.261931,0.839631,-0.043568,0.043868
+Surgical,3408,0.149061,3,Native + masking,held-out unit,103.82684,0.831844,-0.042889,0.043253
+Surgical,3408,0.149061,3,Median,held-out unit,102.620165,0.834963,-0.044718,0.047501
+Surgical,3408,0.149061,3,Iterative,held-out unit,103.759114,0.829171,-0.045734,0.046067
+Surgical,3408,0.149061,3,Distilled native,held-out unit,104.926076,0.837561,-0.051255,0.052047
+Surgical,3408,0.149061,4,Native,source units,90.927988,0.848713,-0.016155,0.020185
+Surgical,3408,0.149061,4,Native + masking,source units,88.119838,0.85253,-0.009043,0.016181
+Surgical,3408,0.149061,4,Median,source units,92.651965,0.843087,-0.014894,0.026579
+Surgical,3408,0.149061,4,Iterative,source units,93.007338,0.838949,-0.014387,0.02087
+Surgical,3408,0.149061,4,Distilled native,source units,89.745644,0.850316,-0.018807,0.021082
+Surgical,3408,0.149061,4,Native,held-out unit,101.715802,0.843334,-0.045324,0.045374
+Surgical,3408,0.149061,4,Native + masking,held-out unit,101.369254,0.838265,-0.040129,0.041648
+Surgical,3408,0.149061,4,Median,held-out unit,102.61441,0.837966,-0.044248,0.04448
+Surgical,3408,0.149061,4,Iterative,held-out unit,104.345489,0.835216,-0.046889,0.047672
+Surgical,3408,0.149061,4,Distilled native,held-out unit,104.581039,0.840573,-0.05159,0.052392
+Surgical,3408,0.149061,5,Native,source units,88.559322,0.85927,-0.017156,0.026068
+Surgical,3408,0.149061,5,Native + masking,source units,90.380425,0.858005,-0.012091,0.023042
+Surgical,3408,0.149061,5,Median,source units,88.889577,0.855388,-0.01267,0.019216
+Surgical,3408,0.149061,5,Iterative,source units,91.774204,0.843247,-0.012943,0.025394
+Surgical,3408,0.149061,5,Distilled native,source units,90.231308,0.854406,-0.018946,0.025813
+Surgical,3408,0.149061,5,Native,held-out unit,103.704806,0.839847,-0.049732,0.049856
+Surgical,3408,0.149061,5,Native + masking,held-out unit,104.741405,0.829568,-0.044959,0.046617
+Surgical,3408,0.149061,5,Median,held-out unit,105.436313,0.826441,-0.04775,0.048473
+Surgical,3408,0.149061,5,Iterative,held-out unit,105.559951,0.819919,-0.047982,0.048272
+Surgical,3408,0.149061,5,Distilled native,held-out unit,106.023886,0.829425,-0.052245,0.053217
+Surgical,3408,0.149061,6,Native,source units,97.394107,0.843882,-0.019352,0.038836
+Surgical,3408,0.149061,6,Native + masking,source units,97.134085,0.840283,-0.017115,0.03941
+Surgical,3408,0.149061,6,Median,source units,97.653054,0.835834,-0.019195,0.039933
+Surgical,3408,0.149061,6,Iterative,source units,96.946478,0.831651,-0.019269,0.031204
+Surgical,3408,0.149061,6,Distilled native,source units,96.055876,0.835465,-0.024852,0.034061
+Surgical,3408,0.149061,6,Native,held-out unit,103.545448,0.835303,-0.04872,0.048893
+Surgical,3408,0.149061,6,Native + masking,held-out unit,102.030595,0.837465,-0.043865,0.044364
+Surgical,3408,0.149061,6,Median,held-out unit,104.232543,0.832227,-0.046345,0.04657
+Surgical,3408,0.149061,6,Iterative,held-out unit,103.518407,0.834695,-0.049813,0.049813
+Surgical,3408,0.149061,6,Distilled native,held-out unit,104.909122,0.836566,-0.053953,0.05476
+Surgical,3408,0.149061,7,Native,source units,91.219004,0.853241,-0.011498,0.028022
+Surgical,3408,0.149061,7,Native + masking,source units,92.393526,0.850001,-0.004362,0.023592
+Surgical,3408,0.149061,7,Median,source units,93.493077,0.844595,-0.009798,0.025058
+Surgical,3408,0.149061,7,Iterative,source units,93.819159,0.839558,-0.013053,0.026511
+Surgical,3408,0.149061,7,Distilled native,source units,91.434224,0.851634,-0.01595,0.020857
+Surgical,3408,0.149061,7,Native,held-out unit,104.50645,0.826108,-0.043264,0.043264
+Surgical,3408,0.149061,7,Native + masking,held-out unit,104.399954,0.822066,-0.03991,0.040961
+Surgical,3408,0.149061,7,Median,held-out unit,105.081135,0.822476,-0.042109,0.04243
+Surgical,3408,0.149061,7,Iterative,held-out unit,106.864656,0.812786,-0.042417,0.043043
+Surgical,3408,0.149061,7,Distilled native,held-out unit,106.283334,0.823412,-0.048984,0.048984
+Surgical,3408,0.149061,8,Native,source units,92.735359,0.843892,-0.022015,0.023128
+Surgical,3408,0.149061,8,Native + masking,source units,93.389503,0.840518,-0.014961,0.022603
+Surgical,3408,0.149061,8,Median,source units,93.123959,0.841653,-0.018726,0.025635
+Surgical,3408,0.149061,8,Iterative,source units,94.045728,0.839454,-0.017934,0.023602
+Surgical,3408,0.149061,8,Distilled native,source units,93.090197,0.847376,-0.022653,0.026376
+Surgical,3408,0.149061,8,Native,held-out unit,107.650472,0.814809,-0.053797,0.053797
+Surgical,3408,0.149061,8,Native + masking,held-out unit,107.649945,0.819699,-0.051434,0.051903
+Surgical,3408,0.149061,8,Median,held-out unit,108.215658,0.805029,-0.052496,0.052752
+Surgical,3408,0.149061,8,Iterative,held-out unit,107.774207,0.807628,-0.049975,0.050218
+Surgical,3408,0.149061,8,Distilled native,held-out unit,108.084552,0.818884,-0.054977,0.05531
+Surgical,3408,0.149061,9,Native,source units,93.622009,0.840874,-0.022112,0.027065
+Surgical,3408,0.149061,9,Native + masking,source units,94.478904,0.839156,-0.018367,0.032698
+Surgical,3408,0.149061,9,Median,source units,93.734109,0.842141,-0.02086,0.032072
+Surgical,3408,0.149061,9,Iterative,source units,93.694819,0.841533,-0.020112,0.027427
+Surgical,3408,0.149061,9,Distilled native,source units,92.739672,0.846922,-0.025754,0.026309
+Surgical,3408,0.149061,9,Native,held-out unit,101.459233,0.842746,-0.044324,0.045768
+Surgical,3408,0.149061,9,Native + masking,held-out unit,102.624564,0.839266,-0.043007,0.04465
+Surgical,3408,0.149061,9,Median,held-out unit,102.421941,0.837378,-0.045425,0.045633
+Surgical,3408,0.149061,9,Iterative,held-out unit,106.197025,0.823703,-0.046994,0.0479
+Surgical,3408,0.149061,9,Distilled native,held-out unit,104.169762,0.836894,-0.051398,0.052247
