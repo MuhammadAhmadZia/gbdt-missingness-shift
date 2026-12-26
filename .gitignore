@@ -1,4 +1,7 @@
-data_cache/
-parts/
 __pycache__/
 *.pyc
+data/
+*.tmp
+*.part
+.DS_Store
+.ipynb_checkpoints/

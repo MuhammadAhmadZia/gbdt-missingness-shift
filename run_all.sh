@@ -1,14 +1,18 @@
 #!/usr/bin/env bash
-# Runs every experiment on two processes, then writes the tables and figures. About one hour on a two-core machine.
+# Runs every experiment, then writes the tables and figures. Finished seeds are skipped.
+# usage: bash run_all.sh [output folder, default out] [data folder, default data]
 set -euo pipefail
 cd "$(dirname "$0")"
-mkdir -p parts/dose
-python src/dose_response.py 0 2 10 parts/dose & a=$!
-python src/dose_response.py 1 2 10 parts/dose & b=$!
-wait $a; wait $b
-python -c "import glob, pandas as pd; d = pd.concat(map(pd.read_csv, sorted(glob.glob('parts/dose/part_*.csv')))); d.round(6).to_csv('results/dose_response.csv', index=False)"
-for e in own units learners settings training; do python src/other_experiments.py $e 2 results; done
-python src/new_gaps_other_learners.py 20 results
-python src/other_experiments.py time 1 results      # alone, so that nothing else disturbs the clock
-python src/make_tables.py
-python src/make_figures.py
+OUT=${1:-out}; DATA=${2:-data}
+python run_experiment.py --exp dose     --seeds 0:10 --out "$OUT" --data "$DATA"
+python run_experiment.py --exp real     --seeds 0:20 --out "$OUT" --data "$DATA"
+python run_experiment.py --exp unit     --seeds 0:10 --out "$OUT" --data "$DATA"
+python run_experiment.py --exp library  --seeds 0:5  --out "$OUT" --data "$DATA"
+python run_experiment.py --exp sens     --seeds 0:5  --out "$OUT" --data "$DATA"
+python run_experiment.py --exp ablation --seeds 0:5  --out "$OUT" --data "$DATA"
+python new_gaps_learners.py             --seeds 0:20 --out "$OUT" --data "$DATA"
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python run_experiment.py --exp latency --seeds 0:3 --out "$OUT" --data "$DATA" --n_jobs 1
+python analyze.py --out "$OUT"
+python make_tables.py --out "$OUT" > /dev/null
+python make_figures.py --out "$OUT" --data "$DATA"
+python make_method_figure.py --out "$OUT"

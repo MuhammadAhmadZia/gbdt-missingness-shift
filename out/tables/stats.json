@@ -1,0 +1,49 @@
+{
+  "seeds_dose": 10,
+  "prefixed_check": {
+    "diabetes": {
+      "breaking_dose": 0.9,
+      "breaking_pattern_auroc": 0.5604345340539914,
+      "real_pattern_auroc": 0.5260203144337872,
+      "reaches": false
+    },
+    "icu": {
+      "breaking_dose": 0.8,
+      "breaking_pattern_auroc": 0.7110627643802622,
+      "real_pattern_auroc": 0.6953695504776555,
+      "reaches": false
+    },
+    "nhanes": {
+      "breaking_dose": 0.9,
+      "breaking_pattern_auroc": 0.5952483069810321,
+      "real_pattern_auroc": 0.5724887132068804,
+      "reaches": false
+    },
+    "VERDICT": "STOP"
+  },
+  "n_cells": 33,
+  "n_break_cells": 21,
+  "seeds_real": 20,
+  "real_pattern_auroc": {
+    "diabetes": 0.526,
+    "icu": 0.6954,
+    "nhanes": 0.5725
+  },
+  "real_audit": {
+    "diabetes": {
+      "dividend": 3.052368731231853e-05,
+      "audit_gap": 4.14127921954846e-05,
+      "audit_excess": 1.7026121057309162e-05
+    },
+    "icu": {
+      "dividend": 0.001585019440443014,
+      "audit_gap": -0.0006898935836655101,
+      "audit_excess": 0.0003970781413484087
+    },
+    "nhanes": {
+      "dividend": -6.779245083309085e-05,
+      "audit_gap": 1.0820245532384976e-05,
+      "audit_excess": 0.00011605082655763363
+    }
+  }
+}

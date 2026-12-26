@@ -2,70 +2,73 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639377.svg)](https://doi.org/10.5281/zenodo.25639377)
 
-Code, results and figure scripts for the paper by Muhammad Ahmad Zia, Atif Ikram, Marwan Abu-Zanona, Ali Salem Bin Sama, Mohammed Abual-Rub, Abdulmalik AlJabr and Najla Abdulaziz Almousa.
+Code, result files and figure scripts for the paper by Muhammad Ahmad Zia, Atif Ikram, Marwan Abu-Zanona, Ali Salem Bin Sama, Mohammed Abual-Rub, Abdulmalik AlJabr and Najla Abdulaziz Almousa.
 
 Gradient-boosted trees accept missing values without imputation. This study tests what happens to that default when the process that produces the gaps changes between training and serving. Seven handling methods are compared on three open health datasets, with a distilled native model as the low-cost alternative to imputation at serving time.
 
-## What the results here are
+The files in `out/` are the runs reported in the paper. `analyze.py` and `make_tables.py` rebuild every value of Tables 5 to 11 and S1 to S3 from them, so no number is typed by hand.
 
-The code follows the Methods section of the paper, and the files in `results/` come from a complete re-run of the experiments with it. They are not the run that produced the numbers printed in the paper, so small differences are expected. `results/comparison_with_paper.csv` sets all 706 printed values of Tables 5 to 11 beside the values of this repository.
+## Files
 
-| Paper table | Mean values compared | Median difference | Largest difference |
-|---|---|---|---|
-| 5, dose response (Brier points) | 108 | 0.4 | 7.2, iterative against native at the strongest link |
-| 6, discrimination and calibration | 81 | 0.001 | 0.017 |
-| 7, value-linked missingness (Brier points) | 63 | 0.2 | 1.2 |
-| 9, datasets' own missingness (Brier points) | 72 | 0.1 | 0.9 |
-| 10, held-out ICU units (Brier points) | 32 | 0.2 | 0.8 |
-
-Three results sit close to a threshold and move in the re-run:
-
-- By the paper's decision rule, 18 of the 24 outcome-linked configurations break here and 20 in the paper. The breaking point comes one ratio later on NHANES I (0.8) and on the ICU dataset (0.7).
-- The missingness dividend and pattern informativeness rank the breaking configurations equally well here (area under the curve 0.83 for both, against 0.90 and 0.81 in the paper).
-- With XGBoost and scikit-learn the distilled model stays within 3.5 Brier points of iterative imputation under full observation here (NHANES I, ratio 0.3), and within 3 in the paper.
-
-Serving times (Table 11) depend on the machine. Read them as ratios between methods.
-
-## Layout
-
-| Path | Content |
+| File | What it does |
 |---|---|
-| `src/dose_response.py` | Induced missingness: Tables 5 to 8, Figs. 1, 3, 4, 5 and 7 |
-| `src/other_experiments.py` | Datasets' own missingness, held-out ICU units, other learners, sensitivity, training-time variants, serving time: Tables 9 to 11 and S1 to S3 |
-| `src/new_gaps_other_learners.py` | New gaps with three learners: Table S4 |
-| `src/make_tables.py` | Summary tables and the comparison with the printed values |
-| `src/make_figures.py` | Figures. Fig. 6 and the serving times in Fig. 7 use the values printed in the paper |
-| `results/` | One row per seed, method and condition |
-| `results/tables/` | The tables with 95% intervals |
-| `figures/` | Figures as 600 dpi PNG and vector PDF. Fig. 2 is a drawing |
+| `mshift_lib.py` | Data loaders, missingness mechanisms, the handling methods, metrics and timing |
+| `run_experiment.py` | The experiments. One CSV per experiment and dataset, one row per seed, condition and method |
+| `new_gaps_learners.py` | New gaps in complete features with three learners (Table S4) and the check of a missing age |
+| `analyze.py` | Summaries, paired differences, the breaking rule and the alarms, written to `out/tables` |
+| `make_tables.py` | The paper tables as Markdown, `out/tables/paper_tables.md` |
+| `make_figures.py` | Figures 1 and 3 to 7 |
+| `make_method_figure.py` | Figure 2, the method diagram |
+| `colab_run_all.ipynb` | The same pipeline as a Colab notebook that saves everything to Google Drive |
+| `run_all.sh` | The whole study in one command |
+| `pilot/` | The two pilot scripts. `check_breaking_point.py` states the decision rule that was fixed before the full experiment |
+| `out/` | Raw runs, tables and figures (600 dpi PNG and PDF) |
+
+## Which file holds which table
+
+| Paper | Raw runs in `out/` |
+|---|---|
+| Tables 5 to 8, Figs. 3 to 5 | `dose_*.csv` |
+| Table 9, Fig. 6 | `real_*.csv` |
+| Table 10, Fig. 6 | `unit_icu.csv` |
+| Table 11, Fig. 7 | `latency_*.csv` |
+| Table S1 | `library_*.csv` |
+| Table S2 | `sens_*.csv` |
+| Table S3 | `ablation_*.csv` |
+| Table S4 | `newgaps_*.csv` |
+| New gaps without the masked copy | `extra_new_gaps/real_*.csv` |
+
+The missingness patterns in Fig. 1 are computed from the NHANES I data.
 
 ## Run it
-
-Python 3.13 on a two-core machine; the whole study takes about one hour.
 
 ```bash
 pip install -r requirements.txt
 bash run_all.sh
 ```
 
-To rebuild only the tables and figures from the stored results:
+The stored results are in `out/`, and finished seeds are skipped. To run the study from scratch, write to a new folder: `bash run_all.sh out_new`. A run that stops continues with the same command.
+
+To rebuild only the tables and figures:
 
 ```bash
-python src/make_tables.py
-python src/make_figures.py
+python analyze.py --out out
+python make_tables.py --out out
+python make_figures.py --out out --data data
+python make_method_figure.py --out out
 ```
+
+Run the `latency` experiment alone, with nothing else on the machine, and read serving times as ratios between methods. The reported run used Python 3.13.18 on a two-core Intel Xeon 2.1 GHz virtual machine.
 
 ## Data
 
-The data are not stored here. The scripts download them on first use, and none needs a login.
+The data are not stored here. The loaders download them on first use, and none needs a login.
 
 | Dataset | Source | Licence |
 |---|---|---|
 | NHANES I mortality | [SHAP repository](https://github.com/shap/shap) | MIT (repository) |
 | PhysioNet Challenge 2012 | [PhysioNet](https://physionet.org/content/challenge-2012/1.0.0/) | ODC-By 1.0 |
 | Diabetes 130-US hospitals | [UCI, dataset 296](https://doi.org/10.24432/C5230J) | CC BY 4.0 |
-
-In the Diabetes data the admission types coded as not available, null or not mapped are treated as missing, which gives the 21 features and 18.0% missing cells of Table 1. `results/fig1_patterns.csv` holds only the missing or observed pattern of 44 rows, not their values.
 
 ## Funding
 
